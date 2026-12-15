@@ -28,8 +28,13 @@ jobs:
         with:
           gradle-version: "8.11.1"
 
-      - name: APK'yı derle
-        run: gradle :app:assembleRelease --no-daemon
+      - name: APK'yı derle (indirme hatasında 3 kez dener)
+        run: |
+          for i in 1 2 3; do
+            gradle :app:assembleRelease --no-daemon && exit 0
+            echo "Deneme $i başarısız, 30 sn sonra tekrar..."; sleep 30
+          done
+          exit 1
 
       - name: Dosya adını düzenle
         run: cp app/build/outputs/apk/release/app-release.apk B2Words.apk
