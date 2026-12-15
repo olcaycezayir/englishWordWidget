@@ -1,0 +1,1129 @@
+# B2–C1 Words — satır biçimi: kelime|tür|İngilizce tanım|örnek cümle
+# Her gün sıradaki 3 (veya 5) kelime gösterilir. Kelime eklemek için satır ekleyip push'lamak yeterli.
+arbitrary|adj|based on chance rather than reason|The rules seem completely arbitrary.
+deficit|noun|the amount by which something is too small|The team overcame a two-goal deficit.
+overwhelm|verb|to have too strong an effect on someone|I was overwhelmed by all the homework.
+rational|adj|based on clear thinking and reason|Let's make a rational decision.
+cease|verb|to stop happening or doing something|The rain ceased at midnight.
+abundant|adj|existing in large amounts|Fish are abundant in this lake.
+indicate|verb|to show or point to something|The map indicates where the treasure is.
+prosper|verb|to be successful, especially financially|The business prospered.
+enrol|verb|to officially join a course or school|I've enrolled in a guitar class.
+conquer|verb|to take control of a place by force; to overcome|She conquered her fear of heights.
+viable|adj|able to work successfully|Is this plan viable?
+renowned|adj|famous and respected|The museum is renowned for its paintings.
+majority|noun|more than half of a group|The majority of students passed the test.
+habitat|noun|the natural home of a plant or animal|Pollution is destroying their habitat.
+evade|verb|to avoid something or someone cleverly|He evaded the question.
+existence|noun|the state of being real or alive|Do you believe in the existence of aliens?
+timid|adj|shy and easily frightened|The timid cat hid under the bed.
+progress|noun|movement towards a better state|You've made great progress this year.
+aspire|verb|to have a strong wish to achieve something|He aspires to become a pilot.
+backlash|noun|a strong negative reaction|The decision caused a backlash among fans.
+thrive|verb|to grow, develop or succeed very well|Some plants thrive in dry conditions.
+deliberate|adj|done on purpose; slow and careful|It was a deliberate attempt to cheat.
+stereotype|noun|a fixed, often unfair idea about a group of people|Not all teenagers fit the stereotype.
+flamboyant|adj|very confident and colourful|He wore a flamboyant suit.
+approach|noun|a way of dealing with something|We need a new approach to this problem.
+counterpart|noun|a person or thing with the same role elsewhere|The minister met his French counterpart.
+anticipate|verb|to expect something and prepare for it|We anticipate a lot of visitors this weekend.
+engulf|verb|to surround or cover completely|Flames engulfed the building.
+humanity|noun|all people; kindness|The doctor showed great humanity.
+absurd|adj|completely silly or unreasonable|It's absurd to pay that much for a T-shirt.
+swift|adj|happening quickly|We received a swift response.
+assess|verb|to judge the quality or size of something|Teachers assess our work every week.
+subsequent|adj|happening after something else|The subsequent days were sunny.
+evoke|verb|to bring a feeling or memory to mind|The song evokes happy memories.
+impression|noun|an opinion or feeling about someone or something|She made a good first impression.
+voluntary|adj|done because you want to, not because you must|The extra class is voluntary.
+desperate|adj|in great need and ready to try anything|They were desperate for water after the hike.
+symbolize|verb|to represent an idea or quality|The dove symbolizes peace.
+peculiar|adj|strange or unusual|There's a peculiar smell in the kitchen.
+enigma|noun|something mysterious and hard to understand|She remains an enigma to me.
+amend|verb|to change something slightly to improve it|They amended the rules of the game.
+deliberately|adv|on purpose, not by accident|He deliberately left the door open.
+observe|verb|to watch something carefully|Scientists observe animals in the wild.
+diligent|adj|working carefully and with effort|She's a diligent worker.
+shun|verb|to avoid someone or something deliberately|He shuns publicity.
+relentless|adj|never stopping or getting weaker|The rain was relentless.
+novel|adj|new and unusual|They came up with a novel solution.
+witness|noun|a person who sees an event happen|The police are looking for witnesses.
+congestion|noun|too much traffic or crowding|Traffic congestion is worse in the morning.
+condone|verb|to accept behaviour that is morally wrong|I don't condone cheating.
+intimidate|verb|to frighten someone to make them do something|Don't let the bigger players intimidate you.
+mature|adj|behaving in a sensible, adult way|He's very mature for his age.
+debate|noun|a formal discussion of different opinions|We had a debate about school uniforms.
+jubilant|adj|extremely happy because of a success|The jubilant fans celebrated all night.
+frantic|adj|very worried and hurried|She made a frantic search for her keys.
+preliminary|adj|coming before the main part|These are only preliminary results.
+entrepreneur|noun|someone who starts their own business|She's a young entrepreneur.
+impeccable|adj|perfect, with no mistakes|His manners are impeccable.
+revive|verb|to bring back to life or use|They revived an old tradition.
+allegedly|adv|according to what people say, without proof|He allegedly stole the money.
+rumour|noun|a story that may not be true|There's a rumour that the school will close.
+continent|noun|one of the large land masses of the world|Africa is a huge continent.
+competent|adj|having enough skill to do something well|He's a competent driver.
+keen|adj|very interested or enthusiastic|She's keen on photography.
+query|noun|a question asking for information|Please send your queries by email.
+cautious|adj|careful to avoid risks or danger|Be cautious when you cross this busy road.
+liable|adj|likely to do or experience something|This road is liable to flood in winter.
+landscape|noun|everything you can see in an area of land|The landscape here is beautiful.
+opulent|adj|rich and luxurious|They stayed in an opulent hotel.
+ridiculous|adj|very silly or unreasonable|That's a ridiculous idea!
+degrade|verb|to make worse in quality; to treat without respect|Plastic takes centuries to degrade.
+explicitly|adv|in a clear and direct way|The rules explicitly forbid phones.
+dissolve|verb|to mix completely into a liquid|Sugar dissolves in hot tea.
+highlight|verb|to draw attention to something important|The report highlights three main problems.
+orthodox|adj|traditional and widely accepted|He uses orthodox teaching methods.
+govern|verb|to officially control a country|The country is governed by a president.
+contradict|verb|to say the opposite of what someone else said|The witness contradicted his earlier statement.
+equality|noun|the state of being equal|They fight for gender equality.
+spur|verb|to encourage someone to do something|The crowd spurred the team on.
+tantalizing|adj|making you want something you can't have|A tantalizing smell came from the kitchen.
+meagre|adj|very small in amount|They lived on a meagre income.
+gradual|adj|happening slowly over a long time|There's been a gradual increase in prices.
+uncanny|adj|strange and difficult to explain|She has an uncanny ability to guess my thoughts.
+currency|noun|the money used in a country|The euro is a currency.
+staunch|adj|very loyal|He's a staunch supporter of the club.
+unprecedented|adj|never having happened before|The storm caused unprecedented damage.
+prohibit|verb|to officially forbid something|Smoking is prohibited in the building.
+sufficient|adj|enough for a purpose|We have sufficient food for the trip.
+pristine|adj|perfectly clean and new|The car is in pristine condition.
+brittle|adj|hard but easily broken|Old bones become brittle.
+restrain|verb|to stop someone from doing something|He restrained himself from shouting.
+update|verb|to make something more modern or add new information|Update the app to get new features.
+stifle|verb|to stop something from happening or developing|Strict rules stifle creativity.
+disturb|verb|to interrupt or annoy someone|Please don't disturb me while I'm studying.
+astonish|verb|to surprise someone very much|The news astonished everyone.
+sanction|noun|an official punishment or permission|They faced sanctions for breaking the rules.
+contingency|noun|a possible future event that you plan for|We have a contingency plan in case of rain.
+acknowledge|verb|to accept or admit that something is true|He acknowledged his mistake.
+jeopardize|verb|to put something in danger|Don't jeopardize your future.
+retrieve|verb|to get something back|The dog retrieved the ball.
+intricate|adj|having many small parts or details|The carpet has an intricate pattern.
+approve|verb|to think something is good; to officially agree|My parents don't approve of my haircut.
+manifest|verb|to show something clearly|His anxiety manifested as headaches.
+insatiable|adj|impossible to satisfy|He has an insatiable appetite for books.
+lucrative|adj|producing a lot of money|It's a lucrative business.
+sensible|adj|showing good judgment|Wearing a helmet is a sensible choice.
+conscious|adj|aware of something; awake|She was conscious of people staring at her.
+immense|adj|extremely large or great|The castle has an immense garden.
+abstract|adj|existing as an idea, not as a physical thing|Love is an abstract concept.
+flexible|adj|able to change or bend easily|My working hours are flexible.
+rival|noun|a person or team you compete against|The two schools are old rivals.
+atmosphere|noun|the mood of a place; the air around Earth|The party had a great atmosphere.
+evolve|verb|to develop gradually|Languages evolve over time.
+imperative|adj|extremely important and urgent|It's imperative that you arrive on time.
+infection|noun|a disease caused by bacteria or a virus|He has an ear infection.
+objective|noun|a goal you are trying to achieve|Our main objective is to win the league.
+concern|noun|a feeling of worry|There is growing concern about pollution.
+gimmick|noun|a trick used to attract attention|The free gift is just a marketing gimmick.
+context|noun|the situation in which something happens|Try to guess the word's meaning from the context.
+vehement|adj|showing strong feeling|She was vehement in her denial.
+futile|adj|having no chance of success|It's futile to argue with him.
+neglect|verb|to fail to take care of something|He neglected his homework all week.
+retaliate|verb|to hurt someone because they hurt you|He retaliated by pushing back.
+eager|adj|wanting very much to do or have something|The students were eager to start the trip.
+monitor|verb|to watch something carefully over time|Doctors monitor the patient's heart.
+fascinate|verb|to attract and hold someone's interest strongly|Space has always fascinated me.
+eloquent|adj|able to speak well and persuasively|He gave an eloquent speech.
+redundant|adj|not needed; having lost a job|That word is redundant in the sentence.
+prevail|verb|to win or be the strongest in the end|Justice will prevail.
+conflict|noun|a serious disagreement or fight|There was conflict between the two groups.
+unravel|verb|to solve a mystery; to come apart|Detectives unravelled the case.
+massive|adj|very large and heavy|A massive rock blocked the road.
+nurture|verb|to care for and help develop|Teachers nurture young talent.
+overlook|verb|to fail to notice or consider something|It's easy to overlook small mistakes.
+aspect|noun|one part or feature of a situation|Money is just one aspect of the job.
+depressed|adj|very sad for a long time|He felt depressed after losing his job.
+minuscule|adj|extremely small|There was a minuscule mark on the screen.
+extraordinary|adj|very unusual or special|She has an extraordinary memory.
+venture|noun|a new, risky business or activity|Their new venture was a success.
+strategy|noun|a plan to achieve a goal|We need a better strategy to win.
+supplement|noun|something added to improve|She takes vitamin supplements.
+incentive|noun|something that encourages you to do something|Free pizza was the incentive to come early.
+confide|verb|to tell someone a secret|She confided in her best friend.
+momentum|noun|the force that keeps something moving|The team gained momentum after the goal.
+mitigate|verb|to make something less harmful|Trees mitigate the effects of pollution.
+threshold|noun|the level at which something starts|She has a low pain threshold.
+notable|adj|important and deserving attention|It was a notable achievement.
+prominent|adj|important, famous or easy to see|She's a prominent scientist.
+stamina|noun|physical or mental strength to continue|Marathon runners need great stamina.
+alert|adj|quick to notice things|Stay alert while driving.
+proceed|verb|to continue or move forward|Please proceed to gate 12.
+invoke|verb|to use a law or idea to support something|He invoked his right to remain silent.
+insurance|noun|an agreement to pay for losses or damage|Do you have travel insurance?
+unassuming|adj|modest and not drawing attention|He's a quiet, unassuming man.
+assumption|noun|something you believe is true without proof|Don't make assumptions about people you don't know.
+accommodate|verb|to provide space for; to adapt to needs|The hotel can accommodate 200 guests.
+mischief|noun|bad behaviour that is annoying but not serious|The kids got up to mischief at the party.
+shortage|noun|a situation where there is not enough of something|There's a shortage of teachers.
+wholesome|adj|good for health or morals|She cooks wholesome meals.
+contempt|noun|a strong feeling of disrespect|She looked at him with contempt.
+deceive|verb|to make someone believe something that is not true|The advert deceived many customers.
+ponder|verb|to think carefully about something|She pondered her next move.
+boast|verb|to talk too proudly about yourself|He's always boasting about his grades.
+prejudice|noun|an unfair opinion formed without knowing the facts|We must fight prejudice in all its forms.
+involve|verb|to include as a necessary part|The job involves a lot of travel.
+autonomy|noun|the freedom to make your own decisions|Teenagers want more autonomy.
+posterity|noun|people who will live in the future|The photos were saved for posterity.
+emulate|verb|to copy someone you admire|He tries to emulate his older brother.
+cumbersome|adj|large and heavy, hard to carry; complicated|The old computer was cumbersome.
+appropriate|adj|suitable for a situation|Jeans aren't appropriate for a wedding.
+versatile|adj|able to be used in many different ways|Eggs are a versatile ingredient.
+uncover|verb|to discover something hidden|Journalists uncovered the truth.
+capable|adj|having the ability or skill to do something|She is capable of running a marathon.
+ambition|noun|a strong wish to achieve something|Her ambition is to become a doctor.
+lament|verb|to express sadness about something|He lamented the loss of his old phone.
+reciprocate|verb|to do the same in return|She smiled and he reciprocated.
+docile|adj|quiet and easy to control|The horse is very docile.
+numerous|adj|very many|He has won numerous awards.
+expectation|noun|a belief about what will happen|The film didn't meet my expectations.
+exhausted|adj|extremely tired|After the match, the players were exhausted.
+shrewd|adj|clever at judging situations|She made a shrewd decision.
+disguise|verb|to change appearance so you are not recognized|The spy disguised himself as a waiter.
+crisis|noun|a time of great danger or difficulty|The country faced an economic crisis.
+diminish|verb|to become smaller or less important|The pain diminished after a few hours.
+underscore|verb|to emphasize something|The accident underscores the need for safety.
+radical|adj|extreme and complete|The company made radical changes.
+heed|verb|to pay attention to advice or a warning|He didn't heed my warning.
+violate|verb|to break a rule or law|He violated the terms of the contract.
+persist|verb|to continue doing something even when it is hard|If the pain persists, see a doctor.
+menace|noun|something dangerous or annoying|The fallen tree is a menace to drivers.
+depict|verb|to show something in a picture or story|The painting depicts a stormy sea.
+propensity|noun|a natural tendency to behave in a certain way|He has a propensity to exaggerate.
+interfere|verb|to get involved in a situation where you are not wanted|Please don't interfere in our argument.
+tremendous|adj|very great in amount or level|They made a tremendous effort.
+pertinent|adj|relevant to the subject|She asked some pertinent questions.
+astonishing|adj|extremely surprising|She ran at an astonishing speed.
+eradicate|verb|to destroy or remove completely|They want to eradicate the disease.
+partisan|adj|strongly supporting one side|The crowd was very partisan.
+distinguish|verb|to see or understand the difference between things|Can you distinguish the twins?
+colleague|noun|a person you work with|She went to lunch with a colleague.
+ambiguous|adj|having more than one possible meaning|The ending of the film is deliberately ambiguous.
+influx|noun|the arrival of many people or things|There's an influx of tourists in summer.
+implausible|adj|difficult to believe|His story was implausible.
+excessive|adj|more than is reasonable|Excessive sugar is bad for you.
+expose|verb|to uncover; to show something hidden|The article exposed the scandal.
+whimsical|adj|playful and unusual|The book has a whimsical style.
+emerge|verb|to come out or appear from somewhere|The sun emerged from behind the clouds.
+transform|verb|to change something completely|The new park transformed the neighbourhood.
+regime|noun|a system of rules or government|He follows a strict fitness regime.
+escalate|verb|to become greater or more serious|The argument escalated quickly.
+reputation|noun|the opinion people have about someone|The restaurant has a good reputation.
+upheaval|noun|a big change causing problems|Moving house is a huge upheaval.
+steadfast|adj|firm and not changing|She remained steadfast in her beliefs.
+inspire|verb|to give someone the wish and energy to do something|Her story inspired me to start running.
+aware|adj|knowing about something|Are you aware of the dangers?
+disrupt|verb|to interrupt and cause problems|The strike disrupted train services.
+instinct|noun|a natural feeling that makes you act without thinking|Birds build nests by instinct.
+guilty|adj|feeling bad about doing wrong; responsible for a crime|I feel guilty about lying.
+commodity|noun|a product that can be bought and sold|Coffee is an important commodity.
+opaque|adj|not possible to see through; hard to understand|The glass in the bathroom is opaque.
+enterprise|noun|a business; a difficult new project|She started her own enterprise.
+conscientious|adj|working hard and carefully|She's a conscientious student.
+volatile|adj|likely to change suddenly|Prices are very volatile.
+unanimous|adj|agreed by everyone|The decision was unanimous.
+drought|noun|a long period without rain|The drought destroyed the crops.
+exorbitant|adj|much too expensive|The hotel prices are exorbitant.
+hindsight|noun|understanding a situation only after it has happened|In hindsight, I should have studied more.
+hazard|noun|something that could be dangerous|Ice on the road is a serious hazard.
+evident|adj|clear and easy to see or understand|It was evident that she was tired.
+ethical|adj|morally right|Is it ethical to test products on animals?
+renovate|verb|to repair and improve a building|They renovated the old house.
+honour|noun|great respect; something that makes you proud|It's an honour to meet you.
+obligation|noun|something you must do because of a rule or duty|You have no obligation to buy anything.
+vivid|adj|very bright, clear or detailed|I have vivid memories of my first school day.
+misconception|noun|a wrong idea or belief|It's a common misconception that bats are blind.
+alter|verb|to change something|They altered the plan at the last minute.
+defiant|adj|refusing to obey|The defiant child refused to go to bed.
+induce|verb|to cause something to happen|Warm milk can induce sleep.
+embody|verb|to represent an idea completely|He embodies the spirit of the team.
+inept|adj|lacking skill|He's inept at cooking.
+adjacent|adj|next to or near something|The gym is adjacent to the school.
+overcome|verb|to succeed in dealing with a problem|She overcame her fear of flying.
+collaborate|verb|to work together with others|The two artists collaborated on a song.
+gratify|verb|to please someone|I was gratified by their kind words.
+affluent|adj|having a lot of money; rich|They live in an affluent neighbourhood.
+proportion|noun|a part of a whole; the relationship between sizes|A large proportion of the class wears glasses.
+tolerate|verb|to accept something unpleasant without complaining|I can't tolerate loud music at night.
+selective|adj|choosing carefully|He's very selective about his friends.
+finance|noun|the management of money|She works in finance.
+modest|adj|not talking proudly about your abilities|She's very modest about her success.
+aberration|noun|a change from what is normal or expected|The bad result was an aberration in an otherwise great season.
+retrospect|noun|thinking about past events|In retrospect, it was a good decision.
+impede|verb|to slow down or block progress|Fallen trees impeded traffic.
+stagnant|adj|not moving or developing|The economy has been stagnant.
+entail|verb|to involve something as a necessary part|The job entails a lot of travel.
+isolate|verb|to separate someone or something from others|The village was isolated by the snow.
+inevitable|adj|certain to happen and impossible to avoid|Mistakes are inevitable when you learn.
+collapse|verb|to fall down suddenly|The old bridge collapsed in the storm.
+blunt|adj|saying what you think very directly|To be blunt, your essay needs work.
+certificate|noun|an official document proving something|You'll get a certificate at the end of the course.
+abrupt|adj|sudden and unexpected; rude and short|The meeting came to an abrupt end.
+discrepancy|noun|a difference between things that should match|There's a discrepancy in the figures.
+detrimental|adj|causing harm or damage|Too much screen time can be detrimental.
+nuisance|noun|something or someone that is annoying or causes problems|The noise from the road is a real nuisance.
+occur|verb|to happen|When did the accident occur?
+juxtapose|verb|to put things side by side to compare|The exhibition juxtaposes old and new art.
+durable|adj|able to last a long time|These boots are very durable.
+bewildered|adj|very confused|He looked bewildered by the question.
+delicate|adj|easily damaged; needing careful treatment|This is a delicate situation.
+refine|verb|to improve something by making small changes|She refined her essay before submitting it.
+sympathetic|adj|showing that you understand someone's problems|My friend was very sympathetic when I failed.
+provoke|verb|to cause a strong reaction, especially anger|His comment provoked an argument.
+endure|verb|to suffer something difficult for a long time|They endured hours of waiting at the airport.
+confirm|verb|to say something is definitely true|Please confirm your booking.
+ludicrous|adj|so silly it is funny|What a ludicrous suggestion!
+negotiate|verb|to discuss something to reach an agreement|They negotiated a better price.
+divert|verb|to change the direction of something|Traffic was diverted because of the accident.
+despise|verb|to hate someone or something very much|She despises cruelty to animals.
+abandon|verb|to leave someone or something forever|They had to abandon the car in the snow.
+thwart|verb|to stop someone from doing something|Police thwarted the robbery.
+tenuous|adj|very weak or slight|The link between the two is tenuous.
+bully|verb|to hurt or frighten a weaker person|No one should be bullied at school.
+reticent|adj|not wanting to talk about feelings|She's reticent about her private life.
+rebuke|verb|to criticize someone sharply|The teacher rebuked him for being rude.
+erratic|adj|not regular or predictable|His behaviour has been erratic lately.
+invisible|adj|impossible to see|Air is invisible.
+improvise|verb|to do something without preparation|She forgot her notes and had to improvise.
+shallow|adj|not deep|The children played in the shallow water.
+decisive|adj|able to make decisions quickly; very important|It was the decisive goal of the match.
+reminiscent|adj|making you remember something similar|The taste is reminiscent of my grandmother's cooking.
+susceptible|adj|easily affected or influenced|Children are susceptible to colds.
+innate|adj|existing from birth; natural|She has an innate talent for music.
+reinforce|verb|to make something stronger|Practice reinforces what you learn.
+priority|noun|something more important than other things|Safety is our top priority.
+compensate|verb|to make up for a loss or a weakness|Hard work can compensate for a lack of talent.
+deprive|verb|to take something important away from someone|Lack of sleep deprives the brain of rest.
+consume|verb|to use or eat something|This car consumes a lot of fuel.
+effort|noun|physical or mental energy used to do something|He made a big effort to be on time.
+augment|verb|to increase the size or value of something|He augments his income by teaching.
+imply|verb|to suggest something without saying it directly|Are you implying that I'm lazy?
+fluctuate|verb|to change often in level or amount|Prices fluctuate during the year.
+impact|noun|a strong effect or influence|Social media has a big impact on teenagers.
+represent|verb|to act or speak for someone; to be a sign of|She represents our school in chess.
+cite|verb|to mention something as an example or proof|She cited three studies in her essay.
+ideal|adj|perfect for a purpose|This is an ideal place for a picnic.
+invade|verb|to enter a place by force|The army invaded the country.
+prudent|adj|careful and sensible|It's prudent to save some money.
+previous|adj|happening before the present one|I met her on a previous visit.
+precaution|noun|an action taken to prevent something bad|Take an umbrella as a precaution.
+grateful|adj|feeling or showing thanks|I'm grateful for your help.
+fortunate|adj|lucky|We were fortunate to get tickets.
+domestic|adj|relating to home or your own country|They only take domestic flights.
+expedition|noun|an organized journey for a purpose|They went on an expedition to the Arctic.
+donate|verb|to give money or things to help others|We donated clothes to charity.
+overt|adj|done openly, not secretly|There was overt hostility between them.
+decade|noun|a period of ten years|Prices have risen over the last decade.
+tenacious|adj|holding firmly; determined|She's a tenacious defender.
+impress|verb|to make someone admire you|She impressed the judges.
+incessant|adj|never stopping|The incessant noise kept me awake.
+corrode|verb|to damage metal slowly by chemical action|Salt water corrodes the car's body.
+forthcoming|adj|happening soon; willing to give information|He wasn't very forthcoming about his plans.
+hoax|noun|a trick to make people believe something false|The bomb threat was a hoax.
+stringent|adj|very strict|There are stringent safety rules.
+dilemma|noun|a situation where you must make a difficult choice|I'm in a dilemma about which school to choose.
+exaggerate|verb|to make something seem bigger or worse than it is|He always exaggerates his stories.
+petty|adj|unimportant; unkind about small things|Don't be petty about who pays.
+substantial|adj|large in amount or importance|He made a substantial improvement.
+barrier|noun|something that stops people from doing something|Language can be a barrier to making friends.
+idle|adj|not working or active; lazy|The machines stood idle.
+envy|noun|the feeling of wanting what someone else has|She looked at his new bike with envy.
+conspicuous|adj|very easy to notice|He felt conspicuous in his bright jacket.
+rectify|verb|to correct something wrong|We'll rectify the mistake immediately.
+diverse|adj|including many different types|London has a very diverse population.
+intense|adj|very strong or extreme|The heat in the desert was intense.
+simultaneously|adv|at exactly the same time|Two goals were scored almost simultaneously.
+struggle|verb|to try very hard to do something difficult|I struggle to wake up early.
+denounce|verb|to criticize something strongly in public|They denounced the decision as unfair.
+rigorous|adj|very careful and thorough|The training is rigorous.
+dormant|adj|not active now but could become active|The volcano has been dormant for years.
+define|verb|to explain the exact meaning of something|How would you define happiness?
+breathtaking|adj|extremely beautiful or surprising|The view from the mountain was breathtaking.
+milestone|noun|an important event in development|Walking is a milestone for babies.
+subsidy|noun|money given to reduce costs|Farmers receive government subsidies.
+drastic|adj|extreme and having a big effect|We need drastic changes to save the planet.
+submit|verb|to give something officially for a decision|Submit your homework by Friday.
+accelerate|verb|to go faster|The car accelerated down the road.
+capacity|noun|the amount something can hold; ability|The stadium has a capacity of 50,000.
+assign|verb|to give someone a job or task|The teacher assigned us a project.
+dismantle|verb|to take something apart|They dismantled the stage after the show.
+device|noun|a machine or tool for a purpose|A phone is a useful device.
+determined|adj|having a firm decision to do something|She was determined to pass the exam.
+extinct|adj|no longer existing|Dinosaurs are extinct.
+proximity|noun|the state of being near|The hotel's proximity to the beach is great.
+anxiety|noun|a feeling of worry and nervousness|Exams cause a lot of anxiety.
+motivate|verb|to make someone want to do something|Good teachers motivate their students.
+reliable|adj|able to be trusted|He's a reliable friend.
+fame|noun|being known by many people|He found fame on YouTube.
+ongoing|adj|continuing to happen|The investigation is ongoing.
+preserve|verb|to keep something safe from harm or change|We need to preserve the rainforest.
+sophisticated|adj|advanced, complex or elegant|This is a sophisticated piece of software.
+legitimate|adj|allowed by law or fair and reasonable|That's a legitimate question.
+forfeit|verb|to lose something as a punishment|The team forfeited the match.
+applause|noun|clapping to show approval|The audience burst into applause.
+meticulous|adj|very careful and paying attention to detail|He keeps meticulous notes.
+adapt|verb|to change to suit a new situation|Animals adapt to their environment.
+apathy|noun|lack of interest or enthusiasm|Voter apathy is a big problem.
+endangered|adj|at risk of no longer existing|Pandas are an endangered species.
+moderate|adj|not too much and not too little|Moderate exercise is good for you.
+ultimately|adv|in the end; finally|Ultimately, the choice is yours.
+entice|verb|to persuade by offering something attractive|The smell enticed us into the bakery.
+indifferent|adj|not interested or caring|He seemed indifferent to the result.
+glimpse|noun|a quick look at something|I caught a glimpse of the star.
+allocate|verb|to give a part of something for a purpose|Allocate an hour each day for revision.
+impatient|adj|not able to wait calmly|Don't be so impatient!
+marginal|adj|very small and not important|There was a marginal improvement.
+pragmatic|adj|dealing with things in a practical way|We need a pragmatic approach.
+proactive|adj|acting before problems happen|Be proactive about your health.
+succinct|adj|clearly expressed in few words|Give a succinct answer.
+setback|noun|a problem that delays progress|The injury was a setback for the team.
+refute|verb|to prove that something is false|She refuted all the claims against her.
+cordial|adj|friendly and polite|They had a cordial conversation.
+bustling|adj|full of busy activity|We walked through the bustling market.
+yield|verb|to produce a result; to give way|The experiment yielded surprising results.
+obscure|adj|not well known or hard to understand|He listens to obscure bands from the 70s.
+palpable|adj|so strong it can almost be felt|The tension in the room was palpable.
+nevertheless|adv|despite what has just been said|It was raining; nevertheless, we went out.
+disdain|noun|a feeling that something is not worth respect|He looked at the food with disdain.
+contrast|noun|a clear difference between things|There's a big contrast between summer and winter.
+convince|verb|to make someone believe something is true|She convinced me to join the team.
+thorough|adj|careful and complete|The doctor gave me a thorough check-up.
+evidence|noun|facts that prove something is true|There's no evidence that he did it.
+overhaul|verb|to examine and repair or improve completely|They overhauled the school's IT system.
+exceed|verb|to be more than a limit or amount|The cost exceeded our budget.
+display|verb|to show something for people to see|The shop displays its new shoes in the window.
+valuable|adj|worth a lot of money; very useful|This is valuable advice.
+preclude|verb|to prevent something from happening|The injury precluded him from playing.
+hamper|verb|to make it hard for something to happen|Bad weather hampered the rescue.
+kindle|verb|to start a fire; to make a feeling begin|The trip kindled her interest in history.
+gadget|noun|a small, clever tool or device|He loves the latest gadgets.
+tense|adj|nervous and unable to relax|The atmosphere before the final was tense.
+consistent|adj|always behaving or happening the same way|He's been consistent in his training.
+embarrass|verb|to make someone feel shy or ashamed|Please don't embarrass me in front of my friends.
+cater|verb|to provide what is needed or wanted|The shop caters for young customers.
+disadvantage|noun|something that makes success harder|Being short is a disadvantage in basketball.
+elusive|adj|difficult to find, catch or achieve|Success proved elusive.
+tentative|adj|not certain or confident|We made tentative plans for the weekend.
+unwarranted|adj|not justified|His criticism was unwarranted.
+manipulate|verb|to control someone in a clever, unfair way|Some ads try to manipulate children.
+widespread|adj|happening in many places or among many people|The use of smartphones is widespread.
+fund|noun|money saved or collected for a purpose|They set up a fund for the new library.
+ample|adj|more than enough|There's ample time to finish the test.
+impose|verb|to force a rule or burden on someone|The school imposed a ban on phones.
+alleviate|verb|to make pain or a problem less severe|The medicine alleviated his headache.
+verify|verb|to check that something is true|Please verify your email address.
+uphold|verb|to support a decision or principle|The court upheld the ruling.
+circumstance|noun|a fact or situation that affects something|Under no circumstances should you open the door.
+obstinate|adj|refusing to change your mind|He's too obstinate to apologize.
+inferior|adj|lower in quality or value|This copy is inferior to the original.
+concept|noun|an idea or principle|The concept of time is hard to explain.
+dominate|verb|to control or have power over something|Their team dominated the whole match.
+persevere|verb|to keep trying despite difficulties|If you persevere, you'll succeed.
+dexterity|noun|skill in using your hands or mind|Playing piano requires great dexterity.
+elaborate|adj|detailed and carefully planned|They made an elaborate birthday cake.
+ephemeral|adj|lasting only a very short time|Fame on social media is often ephemeral.
+outrage|noun|a strong feeling of anger and shock|The decision caused public outrage.
+indispensable|adj|absolutely necessary|A phone is indispensable today.
+punctual|adj|arriving at the expected time|Please be punctual for class.
+compel|verb|to force someone to do something|The rain compelled us to stay inside.
+salient|adj|most important or noticeable|Here are the salient points.
+endorse|verb|to publicly support something|The athlete endorses a sports brand.
+irrational|adj|not based on reason|She has an irrational fear of birds.
+wary|adj|careful because of possible danger|Be wary of strangers online.
+mundane|adj|ordinary and boring|I spent the day doing mundane tasks.
+philanthropy|noun|helping others by giving money|She's known for her philanthropy.
+perplexed|adj|confused and unable to understand|She looked perplexed by the question.
+probe|verb|to examine or ask questions to find the truth|Reporters probed into his past.
+paradox|noun|a situation or statement that seems impossible but is true|It's a paradox that the more we rest, the more tired we feel.
+consequence|noun|a result of an action, often a bad one|Every decision has consequences.
+accomplish|verb|to succeed in doing something difficult|We accomplished everything we set out to do.
+scarce|adj|not enough; difficult to find|Water is scarce in the desert.
+adequate|adj|good or large enough for a need|The room has adequate space for two people.
+rudimentary|adj|very basic|I have a rudimentary knowledge of French.
+justice|noun|fairness in the way people are treated|They want justice for the victims.
+recognize|verb|to know someone or something you have seen before|I didn't recognize you with short hair.
+pensive|adj|thinking deeply and seriously|She looked pensive.
+synthesis|noun|combining parts into a whole|The essay is a synthesis of many ideas.
+tendency|noun|a habit of behaving in a certain way|He has a tendency to talk too much.
+adolescent|noun|a young person between child and adult|Adolescents need a lot of sleep.
+exclude|verb|to deliberately not include something|Don't exclude anyone from the game.
+imitate|verb|to copy someone's behaviour|He can imitate famous voices.
+robust|adj|strong and unlikely to break or fail|This phone case is very robust.
+fundamental|adj|forming the base of something; very important|Reading is a fundamental skill.
+naive|adj|too trusting because of lack of experience|It was naive to believe his promise.
+intervene|verb|to get involved to change or stop something|The teacher intervened to stop the fight.
+conclude|verb|to end; to decide after thinking|The study concluded that sleep helps memory.
+resonate|verb|to have special meaning for someone|His words resonated with the audience.
+exemplify|verb|to be a typical example of something|This building exemplifies modern design.
+insight|noun|a deep and clear understanding of something|The book gives insight into life in Japan.
+mediocre|adj|not very good; average|The food was mediocre.
+utmost|adj|greatest possible|This is of the utmost importance.
+discern|verb|to notice or understand something not obvious|I could discern a shape in the fog.
+austere|adj|plain and without decoration; strict|The room was austere and cold.
+expertise|noun|special skill or knowledge|We need someone with technical expertise.
+harass|verb|to annoy or threaten someone repeatedly|Nobody should be harassed online.
+succumb|verb|to be unable to resist|I succumbed to temptation and ate the cake.
+tranquil|adj|calm and peaceful|We spent a tranquil afternoon by the lake.
+extreme|adj|very great or severe|Extreme weather is becoming more common.
+demand|noun|a strong request; the need for something|There's a big demand for electric cars.
+portray|verb|to show or describe someone in a certain way|The film portrays him as a hero.
+elated|adj|extremely happy and excited|She was elated with her results.
+bolster|verb|to support or make something stronger|The win bolstered the team's confidence.
+arduous|adj|difficult and tiring|It was an arduous climb to the top.
+sole|adj|only; single|He was the sole survivor.
+replenish|verb|to fill something up again|Drink water to replenish lost fluids.
+ratify|verb|to make an agreement official|The countries ratified the treaty.
+concentrate|verb|to give all your attention to something|I can't concentrate with this noise.
+admire|verb|to respect and approve of someone|I admire her courage.
+revere|verb|to admire and respect deeply|He's revered by his fans.
+immediate|adj|happening at once, without delay|We need an immediate answer.
+enhance|verb|to improve the quality or value of something|Good lighting enhances a photo.
+morale|noun|the level of confidence in a group|Team morale was high after the win.
+tackle|verb|to try to deal with a difficult problem|We need to tackle climate change now.
+hypothesis|noun|an idea that has not yet been proved|Scientists tested the hypothesis.
+reveal|verb|to show or tell something that was secret|She revealed the truth at last.
+magnificent|adj|very beautiful and impressive|The palace was magnificent.
+complex|adj|made of many connected parts; complicated|The human brain is extremely complex.
+gloomy|adj|dark; sad and without hope|It was a gloomy winter day.
+surrender|verb|to stop fighting and accept defeat|The army surrendered after a long battle.
+perpetual|adj|never ending or changing|He lives in perpetual fear.
+equivalent|adj|equal in value or meaning|Is there an English equivalent of this word?
+vital|adj|extremely important or necessary|Regular exercise is vital for health.
+reproach|noun|criticism or disapproval|Her behaviour is beyond reproach.
+reassure|verb|to make someone feel less worried|The doctor reassured her that she was fine.
+avid|adj|very enthusiastic about something|She's an avid reader.
+flourish|verb|to grow or develop successfully|Small businesses flourish in this town.
+predominantly|adv|mostly; mainly|The audience was predominantly young.
+prevalent|adj|common in a particular place or time|The disease is prevalent in hot countries.
+hostile|adj|unfriendly and ready to argue or fight|The crowd was hostile towards the referee.
+audacious|adj|showing brave willingness to take risks|It was an audacious plan.
+rigid|adj|stiff and not able to bend or change|The rules are too rigid.
+deter|verb|to discourage someone from doing something|Cameras deter thieves.
+heroic|adj|very brave|The firefighter made a heroic rescue.
+campaign|noun|a planned series of actions for a goal|They started a campaign to save the park.
+ruthless|adj|not caring if you hurt others|He's a ruthless businessman.
+dearth|noun|a lack of something|There's a dearth of good restaurants here.
+bold|adj|brave and confident|It was a bold decision.
+junior|adj|younger or lower in rank|He's a junior member of the team.
+terrify|verb|to make someone very frightened|Spiders terrify my sister.
+income|noun|money received from work or investments|They have a high income.
+phenomenon|noun|something that exists and can be seen, often unusual|The northern lights are a natural phenomenon.
+amateur|noun|someone who does something for fun, not money|He's a talented amateur photographer.
+tumultuous|adj|very loud, busy or confused|The team received a tumultuous welcome.
+former|adj|happening or existing before|My former teacher still writes to me.
+precarious|adj|not safe; likely to fall or fail|The vase was in a precarious position.
+suspicious|adj|feeling that something is wrong; seeming wrong|The guard noticed a suspicious bag.
+passionate|adj|having very strong feelings about something|He's passionate about football.
+upcoming|adj|happening soon|Are you ready for the upcoming exams?
+casual|adj|relaxed and informal|We wore casual clothes to the party.
+transparent|adj|clear enough to see through; open and honest|The bottle is made of transparent plastic.
+incompatible|adj|not able to exist or work together|Their ideas are incompatible.
+respond|verb|to answer or react|She didn't respond to my message.
+nuance|noun|a very small difference in meaning or feeling|She understands the nuances of the language.
+empirical|adj|based on observation or experience|We need empirical evidence.
+utilize|verb|to use something effectively|We should utilize solar energy more.
+advent|noun|the arrival of something important|The advent of the internet changed everything.
+bond|noun|a close connection between people|There's a strong bond between the sisters.
+sensitive|adj|easily hurt or upset; noticing small changes|My teeth are sensitive to cold drinks.
+aggressive|adj|ready to attack or argue|The dog became aggressive.
+reflect|verb|to think deeply; to show an image of|Take a moment to reflect on your choices.
+blatant|adj|very obvious and done openly|That was a blatant lie.
+exotic|adj|unusual and coming from a far-away place|They sell exotic fruits at the market.
+fulfil|verb|to do what is wanted, needed or promised|She fulfilled her dream of visiting Japan.
+peril|noun|great danger|The sailors were in great peril.
+tedious|adj|boring and taking a long time|Filling in forms is tedious.
+facilitate|verb|to make an action or process easier|Maps facilitate travel in new cities.
+sacrifice|verb|to give up something valuable for something else|She sacrificed her free time to help others.
+vigorous|adj|strong, active and full of energy|Thirty minutes of vigorous exercise is enough.
+negligible|adj|too small to be important|The difference in price is negligible.
+extravagant|adj|spending or costing too much|They had an extravagant wedding.
+bleak|adj|without hope; cold and empty|The future looked bleak.
+insist|verb|to say firmly that something must happen|My mum insisted that I wear a coat.
+guarantee|verb|to promise that something will happen|We can't guarantee good weather.
+influence|noun|the power to affect how someone thinks or acts|Her older sister had a big influence on her.
+independent|adj|not needing help or control from others|She became independent at a young age.
+nonchalant|adj|calm and seeming not to care|He gave a nonchalant shrug.
+industry|noun|the production of goods; a type of business|The film industry is huge.
+apparent|adj|easy to see or understand|For no apparent reason, he started laughing.
+render|verb|to cause to be; to give|The news rendered her speechless.
+economic|adj|relating to money and trade|The country has economic problems.
+brisk|adj|quick and energetic|We went for a brisk walk.
+facade|noun|the front of a building; a false appearance|Her smile was just a facade.
+inspect|verb|to look at something carefully|The mechanic inspected the engine.
+obtain|verb|to get something, especially with effort|You need to obtain a visa to travel there.
+derive|verb|to get something from a source|Many English words derive from Latin.
+bias|noun|an unfair preference for or against something|The referee showed bias towards the home team.
+plausible|adj|seeming likely to be true|Her excuse sounded plausible.
+identical|adj|exactly the same|The two pictures look identical.
+misleading|adj|giving the wrong idea or impression|The title of the video was misleading.
+harmony|noun|a peaceful situation; pleasant musical sound|They live in harmony with nature.
+flaw|noun|a mistake or weakness|There's a flaw in your argument.
+peripheral|adj|not central or most important|That's a peripheral issue.
+melancholy|noun|a feeling of deep sadness|The song has a touch of melancholy.
+appreciate|verb|to understand the value of something; to be thankful|I really appreciate your help.
+intrigue|verb|to make someone very interested|The mystery intrigued me.
+convene|verb|to come together for a meeting|The committee will convene next week.
+procrastinate|verb|to delay doing something you should do|I always procrastinate before exams.
+entire|adj|whole; complete|I spent the entire day reading.
+nostalgic|adj|feeling happy and sad about the past|Old photos make me nostalgic.
+penalize|verb|to punish someone for breaking a rule|Players are penalized for diving.
+fickle|adj|changing opinions often|Fans can be fickle.
+coherent|adj|clear, logical and easy to understand|She gave a coherent explanation of the problem.
+compliant|adj|following rules or requests|The app is compliant with privacy laws.
+obstacle|noun|something that blocks your way or progress|Fear is the biggest obstacle to success.
+incline|noun|a slope|The bike struggled up the steep incline.
+retain|verb|to keep or continue to have something|It's hard to retain new vocabulary.
+prompt|adj|done quickly and without delay|Thanks for your prompt reply.
+culminate|verb|to end with a particular result|The season culminated in a cup final.
+hypocrisy|noun|saying one thing but doing another|It's hypocrisy to complain about litter and then drop rubbish.
+debt|noun|money that you owe|He's trying to pay off his debts.
+deny|verb|to say that something is not true|He denied breaking the window.
+mimic|verb|to copy how someone speaks or acts|Parrots can mimic human voices.
+insert|verb|to put something into something else|Insert your card into the machine.
+humid|adj|warm and wet in the air|It's very humid in summer.
+infer|verb|to reach a conclusion from evidence|What can you infer from the text?
+similarity|noun|the state of being alike|There's a strong similarity between the brothers.
+internal|adj|inside something|The building has internal stairs.
+reluctant|adj|not willing to do something|She was reluctant to lend him her bike.
+squander|verb|to waste money or chances|He squandered his chance to win.
+principle|noun|a basic rule or belief|It's against my principles to lie.
+precise|adj|exact and accurate|Give me the precise time of the meeting.
+category|noun|a group of things with shared features|Put the words into categories.
+constraint|noun|something that limits what you can do|Time is our biggest constraint.
+impair|verb|to damage or weaken something|Loud music can impair your hearing.
+cultivate|verb|to grow plants; to develop a skill|She cultivated a love of music.
+cooperate|verb|to work together for a shared goal|The two teams cooperated well.
+intrinsic|adj|belonging naturally to something|Every person has intrinsic value.
+stubborn|adj|refusing to change your opinion|My little brother is so stubborn.
+eliminate|verb|to remove or get rid of something completely|We need to eliminate errors from the report.
+global|adj|relating to the whole world|Climate change is a global problem.
+paramount|adj|more important than anything else|Safety is paramount.
+surplus|noun|an amount more than is needed|There's a surplus of food after the party.
+grasp|verb|to understand something; to hold firmly|It took me a while to grasp the idea.
+mandate|noun|official permission or order to do something|The government has a mandate for change.
+profound|adj|very deep or strong|The book had a profound effect on me.
+innovative|adj|using new methods or ideas|It's an innovative way to learn languages.
+meanwhile|adv|at the same time as something else is happening|I'll cook dinner; meanwhile, you can set the table.
+frivolous|adj|silly and not serious|Don't waste money on frivolous things.
+resent|verb|to feel angry because something seems unfair|She resented being treated like a child.
+comply|verb|to obey a rule or request|All visitors must comply with the rules.
+entertain|verb|to keep people interested and amused|The clown entertained the kids.
+perform|verb|to do an action or activity; to entertain|The band performed live last night.
+prospect|noun|the possibility that something will happen|The prospect of exams makes me nervous.
+compliment|noun|a nice thing said about someone|She paid me a compliment on my drawing.
+prolific|adj|producing a great amount|She's a prolific writer.
+distribute|verb|to give things out to several people|The teacher distributed the test papers.
+dubious|adj|doubtful; probably not honest|That's a dubious excuse.
+undermine|verb|to make something weaker gradually|Rumours undermined his confidence.
+conviction|noun|a strong belief|She spoke with great conviction.
+fortune|noun|a large amount of money; luck|He made a fortune selling apps.
+poignant|adj|making you feel sad emotion|It was a poignant moment.
+hostility|noun|unfriendly or aggressive behaviour|There was hostility between the two groups.
+harsh|adj|unkind, cruel or severe|The punishment was too harsh.
+cliff|noun|a high, steep rock face, often by the sea|They walked along the cliff.
+obsessed|adj|thinking about something all the time|He's obsessed with video games.
+jealous|adj|unhappy because someone has what you want|He's jealous of his brother's success.
+annual|adj|happening once every year|The annual festival is in June.
+scrutiny|noun|careful and detailed examination|The new law is under public scrutiny.
+haughty|adj|behaving as if better than others|She gave him a haughty look.
+resilient|adj|able to recover quickly from difficulties|Children are often very resilient.
+lure|verb|to persuade someone to go somewhere with a reward|The offer lured him to a new club.
+instigate|verb|to cause something to begin|He instigated the fight.
+recede|verb|to move back or become less|The floodwater slowly receded.
+attribute|verb|to say something is caused by something|He attributes his success to hard work.
+transient|adj|lasting only a short time|The pain was transient.
+reverse|verb|to change something to its opposite|They reversed their decision.
+resist|verb|to fight against something or not accept it|I couldn't resist eating another cookie.
+straightforward|adj|easy to understand or do|The instructions are straightforward.
+elegant|adj|stylish and attractive|She wore an elegant dress.
+construct|verb|to build something|They constructed a new bridge.
+anonymous|adj|with a name that is not known|The money came from an anonymous donor.
+defer|verb|to delay something until later|They deferred the decision until Monday.
+exclusive|adj|limited to certain people; expensive|It's an exclusive club.
+adhere|verb|to stick to something; to follow a rule|You must adhere to the safety rules.
+mandatory|adj|required by a rule|Wearing a seatbelt is mandatory.
+grant|verb|to give or allow something officially|They granted him a visa.
+sustain|verb|to keep something going over time|It's hard to sustain this speed for long.
+inclined|adj|wanting or likely to do something|I'm inclined to agree with you.
+comprehensive|adj|including everything that is needed|We bought a comprehensive guide to Italy.
+accountable|adj|responsible for your actions|Leaders must be held accountable.
+tangible|adj|real and able to be touched or shown|We need tangible results.
+margin|noun|the empty space at the side of a page; a small difference|They won by a narrow margin.
+surge|noun|a sudden increase|There was a surge in ticket sales.
+reject|verb|to refuse to accept something|The publisher rejected her first book.
+coincide|verb|to happen at the same time|My birthday coincides with the holiday.
+valid|adj|legally acceptable or logically correct|Your ticket is valid for one month.
+classify|verb|to put things into groups|Scientists classify animals by type.
+aloof|adj|unfriendly and distant|She seemed aloof at the party.
+adjust|verb|to change something slightly to make it better|Adjust the seat so you're comfortable.
+feeble|adj|weak; not effective|He made a feeble attempt to apologize.
+burden|noun|a heavy load or a difficult responsibility|He didn't want to be a burden to his family.
+irony|noun|a situation that is the opposite of what you expect|The irony is that the fire station burned down.
+establish|verb|to start or create something that lasts|The school was established in 1950.
+torrent|noun|a large amount of fast-flowing water or words|A torrent of water rushed down the street.
+discourage|verb|to make someone less confident or willing|Don't let failure discourage you.
+implement|verb|to put a plan or system into action|The school implemented a new timetable.
+broaden|verb|to make something wider or include more|Travel broadens the mind.
+complacent|adj|too satisfied to try to improve|Don't get complacent after one win.
+haphazard|adj|not organized; random|The books were arranged in a haphazard way.
+integrity|noun|the quality of being honest and having strong morals|She's a person of great integrity.
+delusion|noun|a false belief|He's under the delusion that he's always right.
+horrified|adj|very shocked and upset|I was horrified by the news.
+integrate|verb|to combine things so they work together|The new student integrated quickly into the class.
+eminent|adj|famous and respected|An eminent scientist gave the talk.
+fathom|verb|to understand something difficult|I can't fathom why he left.
+sedentary|adj|involving a lot of sitting|A sedentary lifestyle is bad for health.
+notorious|adj|famous for something bad|The road is notorious for accidents.
+plight|noun|a difficult or dangerous situation|The film shows the plight of refugees.
+ancestor|noun|a family member who lived long ago|My ancestors came from Greece.
+articulate|adj|able to express ideas clearly|She's a very articulate speaker.
+inadvertently|adv|without intending to|I inadvertently deleted the file.
+boundary|noun|a line that marks the edge of an area|The river forms the boundary between the two countries.
+commit|verb|to promise to give your time or effort to something|He committed to training every morning.
+identity|noun|who someone is|The police checked his identity.
+visible|adj|able to be seen|The mountain is visible from my window.
+recover|verb|to get better after an illness or problem|It took weeks to recover from the flu.
+assist|verb|to help someone|Can I assist you with your bags?
+random|adj|happening without a plan or pattern|The winners are chosen at random.
+deplete|verb|to reduce the amount of something|Overfishing depletes the oceans.
+cynical|adj|believing people act only for themselves|He's cynical about politicians.
+scorn|noun|a strong feeling of disrespect|She treated the idea with scorn.
+ingenious|adj|very clever and original|What an ingenious idea!
+judicious|adj|showing good judgment|Make judicious use of your time.
+solitary|adj|alone; done without other people|Reading is a solitary activity.
+immigrant|noun|a person who comes to live in a new country|Her grandparents were immigrants.
+urge|verb|to strongly advise someone to do something|Doctors urge people to exercise.
+imminent|adj|about to happen very soon|A storm is imminent.
+signify|verb|to mean or be a sign of something|A red flag signifies danger.
+acquire|verb|to get or gain something|She acquired a love of reading as a child.
+outstanding|adj|extremely good|She's an outstanding student.
+practical|adj|useful and suitable for real situations|We need a practical solution.
+approximately|adv|close to an exact number|The trip takes approximately two hours.
+malicious|adj|intending to harm|Someone spread malicious rumours.
+particular|adj|special or specific, not general|Is there a particular reason you're late?
+divulge|verb|to tell secret information|She refused to divulge her age.
+soothe|verb|to make someone feel calm|Soft music soothes the baby.
+demonstrate|verb|to show clearly how something works or is true|The teacher demonstrated the experiment.
+detect|verb|to notice or discover something|Dogs can detect smells we can't.
+hinder|verb|to make it difficult to do something|Noise hinders concentration.
+subdue|verb|to bring under control|Police subdued the attacker.
+encompass|verb|to include many things|The course encompasses art and history.
+irritate|verb|to annoy someone|His constant humming irritates me.
+conform|verb|to behave as most people expect|He refused to conform to fashion.
+participate|verb|to take part in an activity|Everyone participated in the school play.
+greed|noun|a strong wish for more than you need|Greed is his biggest problem.
+obvious|adj|easy to see or understand|The answer was obvious once I saw it.
+lenient|adj|not strict in punishing|The teacher was lenient with late homework.
+ubiquitous|adj|seeming to be everywhere|Smartphones are ubiquitous.
+restrict|verb|to limit something|The app restricts screen time to two hours.
+notion|noun|an idea or belief|I had no notion of how hard it would be.
+expand|verb|to become or make something larger|The company plans to expand next year.
+criticize|verb|to say what is wrong with something|Don't criticize her cooking.
+suppress|verb|to stop yourself from showing a feeling|She suppressed a laugh.
+incident|noun|an event, especially an unusual or unpleasant one|The police reported a minor incident.
+daunting|adj|making you feel worried about your ability|Starting a new school can be daunting.
+solace|noun|comfort when you are sad|She found solace in music.
+eccentric|adj|strange or unusual in behaviour|My uncle is a bit eccentric.
+estimate|verb|to guess the size or value of something|I estimate it will take two hours.
+secure|adj|safe and protected|Keep your password secure.
+defeat|verb|to win against someone|They defeated the champions 2–0.
+ominous|adj|suggesting something bad will happen|Dark, ominous clouds gathered.
+contribute|verb|to give something to help achieve a result|Everyone contributed to the project.
+rampant|adj|spreading quickly and out of control|Crime was rampant in the city.
+intact|adj|complete and not damaged|The vase arrived intact.
+heal|verb|to become healthy again|The cut healed quickly.
+curiosity|noun|a strong wish to know or learn something|Curiosity is the start of all learning.
+tough|adj|difficult; strong|It was a tough decision.
+linger|verb|to stay somewhere longer than needed|The smell of smoke lingered in the room.
+exploit|verb|to use something or someone unfairly for profit|The company exploited its workers.
+pervasive|adj|existing everywhere|Social media has a pervasive influence.
+paucity|noun|a lack of something|There's a paucity of evidence.
+graduate|verb|to finish a university or school course|She graduated in 2020.
+arise|verb|to happen or start to exist|Problems arose when the internet went down.
+household|noun|all the people living in a home|Every household has a TV.
+candid|adj|honest and direct|She gave a candid interview.
+offend|verb|to make someone upset or angry|I didn't mean to offend you.
+obsolete|adj|no longer used because something better exists|Video tapes are now obsolete.
+relinquish|verb|to give up control or a right|He relinquished his position as captain.
+incur|verb|to experience something bad because of your actions|You'll incur a fine if you're late.
+speculate|verb|to guess without knowing all the facts|People speculated about why he left.
+adverse|adj|having a negative or harmful effect|The medicine has no adverse effects.
+empathy|noun|the ability to share another person's feelings|Good doctors show empathy.
+trivial|adj|not important or serious|Don't argue about trivial things.
+equitable|adj|fair and equal for everyone|We want an equitable solution.
+entitle|verb|to give someone the right to do or have something|The ticket entitles you to a free drink.
+relevant|adj|connected to what is being discussed|Please keep your answers relevant.
+distract|verb|to take someone's attention away from something|The phone distracts me when I study.
+exacerbate|verb|to make a bad situation worse|Stress can exacerbate the problem.
+leverage|noun|power to influence a situation|Their star player gives them leverage.
+heritage|noun|traditions and history passed down over time|The castle is part of our national heritage.
+fallacy|noun|a false idea that many people believe|It's a fallacy that money buys happiness.
+epitome|noun|a perfect example of something|He's the epitome of good manners.
+acclaim|noun|public praise for an achievement|Her first novel won wide acclaim.
+pathetic|adj|making you feel pity; very weak or bad|It was a pathetic excuse.
+intend|verb|to plan to do something|I intend to finish this book tonight.
+distort|verb|to change the shape or truth of something|The newspaper distorted his words.
+devastate|verb|to destroy completely; to make very sad|The earthquake devastated the city.
+infinite|adj|without limits or end|The universe may be infinite.
+reconcile|verb|to become friends again; to make ideas fit|They reconciled after the argument.
+outcome|noun|the final result of something|Nobody could predict the outcome of the match.
+efficient|adj|working well without wasting time or energy|LED bulbs are more efficient.
+innocent|adj|not guilty of a crime|The man was innocent.
+worthwhile|adj|worth the time, money or effort|Learning a language is always worthwhile.
+frequent|adj|happening often|She's a frequent visitor here.
+explicit|adj|clear and exact, with nothing hidden|The instructions were very explicit.
+clarify|verb|to make something clearer or easier to understand|Could you clarify what you mean?
+judge|verb|to form an opinion about someone|Don't judge people by their looks.
+attitude|noun|the way you think and feel about something|He has a positive attitude to school.
+conservation|noun|protecting nature and the environment|Wildlife conservation is important.
+zenith|noun|the highest point of success|At the zenith of his career, he was world champion.
+fragile|adj|easily broken or damaged|Be careful, the glass is fragile.
+attain|verb|to reach or achieve something after effort|She attained her goal of running 10 km.
+beneficial|adj|having a good or helpful effect|Fresh air is beneficial to health.
+intelligent|adj|able to learn and understand quickly|Dolphins are intelligent animals.
+enthusiastic|adj|showing great interest and excitement|The fans were enthusiastic about the new player.
+conventional|adj|traditional and ordinary|They had a conventional wedding.
+frustrated|adj|annoyed because you cannot do what you want|He felt frustrated when the game kept crashing.
+ashamed|adj|feeling bad about something you did|He was ashamed of his behaviour.
+comprise|verb|to consist of or be made up of|The team comprises ten players.
+enable|verb|to make it possible for someone to do something|The app enables you to learn on the go.
+chronic|adj|lasting for a long time|He suffers from chronic back pain.
+pioneer|noun|one of the first people to do something|She was a pioneer in computer science.
+fierce|adj|very strong, violent or intense|There's fierce competition for places.
+rapport|noun|a good relationship with understanding|She has a good rapport with her students.
+spontaneous|adj|done suddenly without planning|We made a spontaneous trip to the beach.
+malleable|adj|easily shaped or influenced|Gold is a malleable metal.
+launch|verb|to start something new; to send into the sky|They launched a new phone this week.
+outweigh|verb|to be greater or more important than|The benefits outweigh the risks.
+feasible|adj|possible and practical to do|Is it feasible to finish by Friday?
+infamous|adj|famous for something bad|The prison is infamous for its conditions.
+zealous|adj|very enthusiastic and committed|He's a zealous supporter of the plan.
+scheme|noun|an organized plan, sometimes a dishonest one|The school started a new recycling scheme.
+tolerant|adj|accepting other people's opinions and behaviour|We should be tolerant of different cultures.
+justify|verb|to give a good reason for something|How can you justify spending so much money?
+brief|adj|lasting only a short time|We had a brief conversation.
+pivotal|adj|very important; central|He played a pivotal role in the win.
+maintain|verb|to keep something in good condition or at the same level|It's hard to maintain a high score all season.
+persuade|verb|to make someone agree to do something|I persuaded my dad to buy a dog.
+prestigious|adj|respected and admired|She goes to a prestigious university.
+pungent|adj|having a very strong smell or taste|The cheese had a pungent smell.
+claim|verb|to say something is true without proof|He claims he saw a ghost.
+devious|adj|clever in a dishonest way|He came up with a devious plan.
+criteria|noun|standards used to judge something|What are the criteria for winning?
+dismal|adj|sad and without hope; very bad|The team's performance was dismal.
+reckless|adj|not caring about danger|He was fined for reckless driving.
+migrate|verb|to move from one place to another|Birds migrate south in winter.
+discreet|adj|careful not to attract attention|Please be discreet about this.
+commercial|adj|related to buying and selling|The film was a commercial success.
+deploy|verb|to put something into use or position|The company deployed a new system.
+conduct|verb|to organize and carry out something|They conducted a survey of students.
+lucid|adj|clear and easy to understand|She gave a lucid explanation.
+compose|verb|to write music or a text|Mozart composed his first symphony as a child.
+mutual|adj|felt or done equally by two or more people|Their respect for each other was mutual.
+undergo|verb|to experience something, especially a change|The city is undergoing big changes.
+credible|adj|able to be believed or trusted|We need credible evidence.
+precedent|noun|an earlier event used as an example|This decision sets a precedent.
+disperse|verb|to spread out over a wide area|The crowd dispersed after the concert.
+inflict|verb|to cause pain or damage to someone|The storm inflicted heavy damage.
+deviate|verb|to move away from what is usual or planned|Don't deviate from the path.
+protagonist|noun|the main character in a story|The protagonist is a young girl.
+resemble|verb|to look like or be similar to someone|He resembles his grandfather.
+intuition|noun|the ability to know something without proof|My intuition told me something was wrong.
+dedicate|verb|to give all your time and energy to something|He dedicated his life to helping animals.
+skeptical|adj|doubting that something is true|I'm skeptical about these diet pills.
+implicit|adj|suggested but not directly said|There was an implicit threat in his words.
+awkward|adj|uncomfortable or embarrassing|There was an awkward silence.
+attempt|noun|an effort to do something|He passed his driving test at the first attempt.
+require|verb|to need something|This job requires a lot of patience.
+foster|verb|to encourage something to develop|Clubs foster friendships among students.
+skeptic|noun|a person who doubts claims|He's a skeptic about horoscopes.
+accessible|adj|easy to reach, enter or understand|The museum is accessible to wheelchair users.
+investigate|verb|to examine something carefully to find the truth|The police are investigating the robbery.
+candidate|noun|a person applying for a job or election|There are three candidates for class president.
+vulnerable|adj|easily hurt or attacked|Young animals are vulnerable to predators.
+trigger|verb|to cause something to start|Loud noises can trigger a dog's fear.
+irrelevant|adj|not connected to what is being discussed|His comment was irrelevant to the topic.
+quell|verb|to stop something such as a protest or fear|Police quelled the riot.
+compatible|adj|able to exist or work together|This charger isn't compatible with my phone.
+reiterate|verb|to say something again|Let me reiterate how important this is.
+conjure|verb|to make something appear as if by magic|The smell conjured up memories of childhood.
+furious|adj|extremely angry|Dad was furious when he saw the car.
+consensus|noun|general agreement among a group|We reached a consensus on the plan.
+occasionally|adv|sometimes, but not often|We occasionally eat out on Fridays.
+vanish|verb|to disappear suddenly|The magician made the coin vanish.
+assert|verb|to state something firmly|She asserted that she was innocent.
+concise|adj|short and clear|Keep your answers concise.
+deserve|verb|to earn something because of your actions|You deserve a rest.
+severe|adj|very serious or bad|There was a severe storm last night.
+agile|adj|able to move quickly and easily|Cats are agile animals.
+contemporary|adj|belonging to the present time|I like contemporary art.
+scenario|noun|a description of a possible situation|In the worst-case scenario, we'll walk home.
+quaint|adj|attractive in an old-fashioned way|We stayed in a quaint little village.
+pinnacle|noun|the highest point of something|Winning the cup was the pinnacle of his career.
+underlying|adj|real but not obvious|What is the underlying cause?
+aesthetic|adj|relating to beauty and how things look|The building has great aesthetic appeal.
+boost|verb|to increase or improve something|A good breakfast boosts your energy.
+seldom|adv|almost never|We seldom see snow here.
+incredible|adj|extremely good or hard to believe|The view from the top was incredible.
+stimulate|verb|to encourage something to grow or become active|Puzzles stimulate the brain.
+discipline|noun|the ability to control your behaviour|Learning an instrument takes discipline.
+potential|noun|ability that could develop in the future|She has the potential to be a great singer.
+impulse|noun|a sudden strong wish to do something|I bought the shoes on impulse.
+rural|adj|relating to the countryside|They live in a rural area.
+defend|verb|to protect from attack or criticism|She defended her friend.
+specify|verb|to say exactly what is needed|Please specify your size.
+commence|verb|to begin|The ceremony will commence at noon.
+accustomed|adj|used to something|I'm accustomed to getting up early.
+stable|adj|firm and not likely to change or fall|Make sure the ladder is stable.
+gradually|adv|slowly over time|The weather gradually improved.
+illuminate|verb|to light something up; to explain|Lamps illuminated the street.
+resource|noun|something useful you can use|The internet is a great resource for students.
+presume|verb|to think something is true without being sure|I presume you've already eaten.
+function|noun|the purpose of something|What's the function of this button?
+plummet|verb|to fall very quickly|Temperatures plummeted overnight.
+unique|adj|being the only one of its kind|Every fingerprint is unique.
+contend|verb|to compete; to claim something is true|Three teams are contending for the title.
+cope|verb|to deal successfully with something difficult|How do you cope with stress?
+permanent|adj|lasting for a very long time or forever|The tattoo is permanent.
+considerable|adj|large in size, amount or importance|The project took a considerable amount of time.
+wield|verb|to hold and use a weapon or power|He wields a lot of influence.
+lavish|adj|large, expensive and impressive|They threw a lavish party.
+astute|adj|clever at understanding situations|She's an astute businesswoman.
+strive|verb|to try very hard to achieve something|We strive to do our best.
+gauge|verb|to judge or measure something|It's hard to gauge how people will react.
+opt|verb|to choose something|She opted for the vegetarian meal.
+solidarity|noun|support between people with shared aims|The students showed solidarity with their teacher.
+consult|verb|to ask an expert for advice|Consult a doctor if you feel ill.
+enormous|adj|extremely large|An enormous whale swam past the boat.
+repudiate|verb|to refuse to accept something|He repudiated the accusations.
+debris|noun|broken pieces left after something is destroyed|Debris from the storm covered the road.
+gullible|adj|easily tricked into believing things|Don't be so gullible.
+encounter|verb|to meet or experience something unexpectedly|We encountered a few problems on the way.
+seek|verb|to try to find or get something|They sought shelter from the rain.
+grim|adj|serious, worrying or unpleasant|The news was grim.
+institution|noun|a large organization such as a bank or school|Universities are important institutions.
+devote|verb|to give a lot of time or attention to something|He devotes his weekends to football.
+rebel|verb|to fight against authority or rules|Teenagers sometimes rebel against their parents.
+default|noun|what happens automatically unless changed|The default language is English.
+hesitate|verb|to pause before doing something because you are unsure|Don't hesitate to ask questions.
+latent|adj|present but not yet active or visible|She has latent musical talent.
+indignant|adj|angry because something is unfair|She was indignant at the accusation.
+gesture|noun|a movement of hands or head to show meaning|He made a friendly gesture.
+arrogant|adj|thinking you are better than others|He's too arrogant to listen.
+acute|adj|very serious or severe; very sharp|There's an acute shortage of nurses.
+humble|adj|not proud; modest|Despite his fame, he's very humble.
+fabricate|verb|to invent something false; to make|He fabricated an excuse.
+thrilled|adj|extremely happy and excited|I was thrilled to win the prize.
+tempt|verb|to make someone want to do something, often wrong|The cake tempted me even though I was full.
+academic|adj|relating to schools and studying|Her academic results are excellent.
+embark|verb|to start something new; to get on a ship|She embarked on a new career.
+remedy|noun|a way to fix a problem or cure an illness|Honey is a good remedy for a sore throat.
+scatter|verb|to spread things over a wide area|The wind scattered the leaves.
+proliferate|verb|to increase quickly in number|Fake news has proliferated online.
+exhilarating|adj|very exciting and enjoyable|The roller coaster was exhilarating.
+disparity|noun|a large difference|There's a disparity between rich and poor.
+aggravate|verb|to make something worse; to annoy|Scratching will only aggravate the rash.
+breakthrough|noun|an important discovery or development|Scientists made a breakthrough in cancer research.
+optimistic|adj|hopeful about the future|She's optimistic about the exam results.
+faithful|adj|loyal and trustworthy|The dog is a faithful companion.
+corporate|adj|relating to large companies|He works in corporate law.
+deteriorate|verb|to become worse|His health deteriorated over the winter.
+inertia|noun|lack of energy or desire to change|Inertia kept him in the same job.
+forbid|verb|to order someone not to do something|My parents forbid me to stay out late.
+apprehensive|adj|worried that something bad will happen|I'm apprehensive about the interview.
+commend|verb|to praise someone formally|The teacher commended his effort.
+examine|verb|to look at something carefully|The doctor examined my throat.
+decline|verb|to become less or worse; to politely refuse|She declined the invitation to the party.
+perennial|adj|lasting a very long time or happening again and again|Money is a perennial problem.
+invaluable|adj|extremely useful|Your advice was invaluable.
+grievance|noun|a complaint about unfair treatment|Workers presented their grievances.
+inherit|verb|to receive something from someone who has died; to get from parents|She inherited her mother's blue eyes.
+remorse|noun|a feeling of being sorry for doing wrong|He showed no remorse.
+eventually|adv|in the end, after a long time|He eventually found his lost keys.
+illustrate|verb|to explain something by using examples or pictures|He illustrated his point with a story.
+tactful|adj|careful not to upset people|She gave a tactful reply.
+prior|adj|existing or happening before|No prior experience is needed.
+mere|adj|used to show how small or unimportant something is|The trip took a mere ten minutes.
+convert|verb|to change into a different form|They converted the garage into a bedroom.
+oppose|verb|to disagree with and try to stop something|Many people opposed the new law.
+disabled|adj|having a physical or mental condition that limits activity|The building has access for disabled people.
+prolong|verb|to make something last longer|Exercise can prolong your life.
+doubt|noun|a feeling of not being sure|I have no doubt she will win.
+regret|verb|to feel sorry about something you did|I regret not studying harder.
+propel|verb|to push something forward|The engine propels the boat.
+proficient|adj|skilled and experienced|She's proficient in three languages.
+craft|noun|a skill of making things by hand|Pottery is a traditional craft.
+clumsy|adj|moving in an awkward way and often dropping things|I'm so clumsy; I broke another glass.
+dispute|noun|an argument or disagreement|The neighbours had a dispute about the fence.
+eclipse|verb|to make something seem less important|Her success eclipsed her brother's.
+helpless|adj|unable to protect yourself|The baby bird was helpless.
+placid|adj|calm and not easily upset|The lake was placid in the morning.
+plagiarism|noun|copying someone else's work as your own|Plagiarism is taken very seriously at school.
+attract|verb|to make people come or be interested|The beach attracts many tourists.
+affordable|adj|cheap enough to buy|They want affordable housing.
+resolve|verb|to find a solution to a problem|They resolved the argument peacefully.
+civilization|noun|a developed society with its own culture|Ancient Egyptian civilization fascinates me.
+segment|noun|one part of something|We watched a short segment of the film.
+initiative|noun|the ability to act without being told what to do|He showed initiative by fixing the problem himself.
+controversial|adj|causing a lot of disagreement|The new rule is very controversial.
+catastrophe|noun|a sudden event causing great damage|The flood was a catastrophe for the town.
+insinuate|verb|to suggest something bad in an indirect way|Are you insinuating that I cheated?
+dialogue|noun|a conversation, especially in a story|The film has funny dialogue.
+endeavour|noun|a serious attempt to do something|Climbing Everest is a risky endeavour.
+perspective|noun|a particular way of thinking about something|Try to see it from my perspective.
+emission|noun|gas or energy sent into the air|Cars produce harmful emissions.
+analogy|noun|a comparison that explains something|He used an analogy of a car engine to explain the heart.
+vary|verb|to be different in different situations|Prices vary from shop to shop.
+decent|adj|good enough; honest and polite|He earns a decent salary.
+predict|verb|to say what will happen in the future|Experts predict a hot summer.
+alien|adj|strange and unfamiliar|The customs felt alien to him at first.
+dynamic|adj|full of energy and new ideas|She's a dynamic leader.
+inhibit|verb|to prevent or slow down something|Fear can inhibit learning.
+benevolent|adj|kind and wanting to help others|A benevolent stranger paid for our meal.
+serene|adj|calm and peaceful|The lake looked serene.
+artificial|adj|made by people, not natural|The drink contains artificial colours.
+absorb|verb|to take in liquid or information|Plants absorb water through their roots.
+perceptive|adj|quick to notice and understand things|He's a very perceptive child.
+insult|verb|to say something rude to hurt someone|He insulted my family.
+dwell|verb|to live somewhere; to keep thinking about something|Don't dwell on your mistakes.
+impartial|adj|fair and not supporting one side|A judge must be impartial.
+emotional|adj|having or showing strong feelings|It was an emotional goodbye.
+interact|verb|to communicate with others|Children learn by interacting with others.
+remote|adj|far away from towns and people|They live in a remote village.
+loyal|adj|always supporting a person or group|He's a loyal fan of his local team.
+formidable|adj|impressive and powerful, often frightening|She's a formidable opponent.
+oust|verb|to force someone out of a position|The manager was ousted after a bad season.
+impetus|noun|something that encourages a process|The award gave her the impetus to continue.
+challenge|noun|something difficult that tests your ability|Climbing the mountain was a real challenge.
+beneath|prep|under something|The cat was hiding beneath the table.
+consider|verb|to think carefully about something|Consider all the options.
+omit|verb|to leave something out|Don't omit any details.
+emphasize|verb|to show that something is especially important|The coach emphasized teamwork.
+expedite|verb|to make something happen faster|Can you expedite the delivery?
+occupy|verb|to fill a space or time|Video games occupy most of his free time.
+appeal|verb|to be attractive or interesting to someone|The idea doesn't appeal to me.
+surpass|verb|to be better or greater than something|The results surpassed our expectations.
+predecessor|noun|the person who had a job before|She's more popular than her predecessor.
+erode|verb|to wear away slowly|The sea has eroded the cliffs.
+inhabit|verb|to live in a place|Penguins inhabit the coldest parts of the world.
+repercussion|noun|an unwanted result of an action|The decision had serious repercussions.
+addicted|adj|unable to stop doing or using something|He's addicted to his phone.
+deem|verb|to consider something in a particular way|The film was deemed unsuitable for children.
+generate|verb|to produce something|Wind turbines generate electricity.
+abide|verb|to accept or follow a rule or decision|Players must abide by the referee's decision.
+abolish|verb|to officially end a law, system or custom|Many countries have abolished the death penalty.
+interpret|verb|to explain or understand the meaning of something|How do you interpret this poem?
+cherish|verb|to love and protect something special|I cherish the memories of that summer.
+educate|verb|to teach someone|Schools educate young people.
+wisdom|noun|the ability to make good decisions from experience|My grandmother is full of wisdom.
+pursue|verb|to try to achieve something over time|He wants to pursue a career in music.
+revise|verb|to study again before an exam; to change|I need to revise for my maths test.
+scant|adj|very little; not enough|He paid scant attention to the teacher.
+oblivious|adj|not aware of what is happening|He was oblivious to the danger.
+summarize|verb|to give the main points of something briefly|Can you summarize the story?
+subtle|adj|not obvious; small and hard to notice|There's a subtle difference in taste.
+myriad|noun|a very large number of things|There are a myriad of stars in the sky.
+glance|verb|to look quickly at something|She glanced at her watch.
+converge|verb|to move towards and meet at a point|The two roads converge near the river.
+perceive|verb|to notice or understand something in a certain way|How do others perceive you?
+foundation|noun|the base of a building or idea|Trust is the foundation of friendship.
+generation|noun|people born around the same time|The younger generation uses TikTok.
+moreover|adv|also; in addition to what was said|The hotel is cheap; moreover, it's near the beach.
+undertake|verb|to agree to do a task|She undertook the job of organizing the trip.
+concede|verb|to admit something is true, often unwillingly|He conceded that he was wrong.
+stigma|noun|a strong feeling of disapproval|There's still a stigma around mental illness.
+supervise|verb|to watch over a person or activity|A teacher supervises the exam.
+vigilant|adj|watching carefully for danger|Stay vigilant when walking at night.
+foresee|verb|to know something will happen before it does|Nobody could foresee the problem.
+dogmatic|adj|insisting your beliefs are right without doubt|He's too dogmatic to listen.
+genuine|adj|real and true, not fake|Is this a genuine leather bag?
+sparse|adj|small in number and spread out|The vegetation is sparse in the desert.
+courage|noun|the ability to do something frightening|It took courage to speak up.
+admission|noun|permission to enter; saying something is true|Admission to the museum is free.
+characteristic|noun|a typical quality of someone or something|Patience is his best characteristic.
+condemn|verb|to say strongly that something is wrong|Leaders condemned the attack.
+recall|verb|to remember something|I can't recall her name.
+magnitude|noun|the great size or importance of something|We didn't realize the magnitude of the problem.
+compromise|noun|an agreement where both sides give something up|We reached a compromise.
+vindicate|verb|to prove someone was right|The results vindicated her decision.
+delay|noun|a period of waiting longer than expected|There was a two-hour delay at the airport.
+generous|adj|happy to give more than is expected|It was generous of you to share your lunch.
+conceal|verb|to hide something so it cannot be seen or known|She tried to conceal her surprise.
+covert|adj|secret or hidden|It was a covert operation.
+elicit|verb|to get a reaction or information from someone|The joke elicited a laugh.
+rely|verb|to depend on someone or something|You can rely on me.
+sluggish|adj|moving more slowly than usual|My laptop is really sluggish today.
+era|noun|a period of time in history|We live in the digital era.
+betray|verb|to be disloyal to someone who trusts you|He betrayed his best friend.
+definite|adj|certain and clear|We need a definite answer.
+excerpt|noun|a short part taken from a longer text|We read an excerpt from the novel.
+prodigy|noun|a young person with great talent|He was a chess prodigy.
+capricious|adj|changing mood or behaviour suddenly|The weather here is capricious.
+allergic|adj|having a bad reaction to something|I'm allergic to cats.
+verdict|noun|a decision made after careful thought|The jury reached a verdict.
+advocate|verb|to publicly support an idea|She advocates for animal rights.
+accumulate|verb|to gradually collect more of something|Dust accumulates under the bed.
+breed|verb|to keep animals to produce young|They breed horses on the farm.
+constant|adj|happening all the time|The baby needs constant attention.
+alternative|noun|another possible choice|Is there an alternative to driving?
+scrupulous|adj|very honest and careful|He's scrupulous about paying his debts.
+issue|noun|an important topic or problem|Climate change is a serious issue.
+lack|noun|the state of not having enough of something|The plants died from lack of water.
+authentic|adj|real, not fake or copied|This is an authentic Italian recipe.
+wander|verb|to walk slowly without a clear direction|We wandered around the old town.
+evaluate|verb|to judge the quality or value of something|Teachers evaluate students' progress every term.
+eventual|adj|happening at the end of a process|Their eventual win surprised everyone.
+elderly|adj|old|She helps her elderly neighbour.
+beware|verb|to be careful of something dangerous|Beware of the dog!
+resignation|noun|leaving a job officially; accepting something bad|He handed in his resignation.
+composure|noun|the state of being calm|She kept her composure under pressure.
+flee|verb|to escape by running away|People fled from the burning building.
+premise|noun|an idea on which an argument is based|The film's premise is very original.
+invest|verb|to put money into something to make profit|He invested in a new company.
+dismiss|verb|to refuse to consider; to send away|He dismissed the idea as silly.
+rhetoric|noun|language used to persuade, often insincere|His speech was full of empty rhetoric.
+withdraw|verb|to take back or move away; to take money out|I need to withdraw some cash.
+creature|noun|any living animal|Strange creatures live in the deep sea.
+premature|adj|happening too early|It's premature to celebrate.
+sincere|adj|honest and meaning what you say|Please accept my sincere apologies.
+resurgence|noun|a return of something after a period of absence|There's been a resurgence of interest in vinyl.
+wistful|adj|sad thinking about something you can't have|She gave a wistful smile.
+meditate|verb|to think calmly in silence|She meditates every morning.
+monotonous|adj|boring because it never changes|His voice is so monotonous.
+essential|adj|absolutely necessary|Water is essential for life.
+exempt|adj|not required to do something others must do|Children are exempt from the fee.
+confront|verb|to face a difficult situation or person|You have to confront your fears.
+vicinity|noun|the area near a place|Is there a bank in the vicinity?
+distinct|adj|clearly different or noticeable|There's a distinct smell of smoke.
+dwindle|verb|to become smaller gradually|Their savings dwindled over the years.
+significant|adj|important or large enough to be noticed|There's a significant difference between them.
+indulge|verb|to allow yourself something you enjoy|I indulged in a big piece of cake.
+remarkable|adj|unusual and surprising in a good way|She made a remarkable recovery.
+embrace|verb|to hug; to accept an idea eagerly|She embraced the chance to travel.
+onset|noun|the beginning of something bad|The onset of winter brought snow.
+lethargic|adj|tired and without energy|I feel lethargic after a big lunch.
+integral|adj|necessary and important as a part of a whole|Music is integral to the film.
+captivate|verb|to hold someone's attention completely|The story captivated the children.
+predicament|noun|a difficult situation|I'm in a bit of a predicament.
+shrink|verb|to become smaller|My jumper shrank in the wash.
+fervent|adj|having very strong feelings|She's a fervent supporter of the club.
+confess|verb|to admit you did something wrong|He confessed to eating the last cookie.
+crucial|adj|extremely important for success|Sleep is crucial for good health.
+trepidation|noun|fear or worry about the future|She opened the letter with trepidation.
+superficial|adj|only on the surface; not deep|It was only a superficial cut.
+dissent|noun|disagreement with an official opinion|There was some dissent within the team.
+vague|adj|not clear or detailed|He gave a vague answer.
+restore|verb|to bring something back to its original state|They restored the old castle.
+pessimistic|adj|expecting bad things to happen|He's pessimistic about his chances of winning.
+ascend|verb|to go up|The plane ascended into the clouds.
+supersede|verb|to replace something older|The new model supersedes the old one.
+confidence|noun|belief in your own abilities|She spoke with confidence.
+resolute|adj|determined and not changing your mind|She was resolute in her decision.
+virtually|adv|almost completely|It's virtually impossible to see in this fog.
+temporary|adj|lasting only for a short time|This is just a temporary job.
+effective|adj|producing the result you want|This is an effective way to learn.
+departure|noun|the act of leaving|Check the departure time of your flight.
+frugal|adj|careful with money|They live a frugal life.
+accurate|adj|correct and exact|The weather forecast was accurate.

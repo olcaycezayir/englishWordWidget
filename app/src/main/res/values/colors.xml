@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F7FF</color>
+    <color name="ink">#12324F</color>
+    <color name="accent">#2F5BD3</color>
+    <color name="muted">#5B6475</color>
+    <color name="ribbon">#2F5BD3</color>
+    <color name="ribbon_text">#FFFFFF</color>
+    <color name="pill">#E3EAFB</color>
+</resources>
