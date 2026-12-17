@@ -4,7 +4,7 @@ name: Build APK
 
 on:
   push:
-    branches: [main]
+    branches: [main, dev] # dev: sadece derler, yayınlamaz
   workflow_dispatch: # Actions sekmesinden elle de çalıştırılabilir
 
 permissions:
@@ -40,6 +40,7 @@ jobs:
         run: cp app/build/outputs/apk/release/app-release.apk B2Words.apk
 
       - name: Release olarak yayınla
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}

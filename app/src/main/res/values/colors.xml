@@ -7,4 +7,6 @@
     <color name="ribbon">#2F5BD3</color>
     <color name="ribbon_text">#FFFFFF</color>
     <color name="pill">#E3EAFB</color>
+    <color name="know_bg">#DDF3E4</color>
+    <color name="know_text">#1E7A44</color>
 </resources>

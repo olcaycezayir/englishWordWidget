@@ -35,7 +35,7 @@ class ConfigActivity : Activity() {
         window.statusBarColor = bg
         window.navigationBarColor = bg
 
-        val current = Words.countFor(this, widgetId)
+        val current = Progress.countFor(this, widgetId)
         val column = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
@@ -58,7 +58,7 @@ class ConfigActivity : Activity() {
             setPadding(0, dp(8), 0, dp(24))
         })
 
-        Words.ALLOWED_COUNTS.forEach { n ->
+        Progress.ALLOWED_COUNTS.forEach { n ->
             column.addView(TextView(this).apply {
                 text = "Günde $n kelime" + if (n == current) "  ✓" else ""
                 setTextColor(onAccent)
@@ -75,8 +75,7 @@ class ConfigActivity : Activity() {
     }
 
     private fun choose(n: Int) {
-        Words.setCountFor(this, widgetId, n)
-        Words.setLastCount(this, n)
+        Progress.setCountFor(this, widgetId, n)
         val manager = AppWidgetManager.getInstance(this)
         manager.updateAppWidget(widgetId, WordWidget.buildViews(this, widgetId))
         WordWidget.scheduleMidnight(this)

@@ -1,75 +1,116 @@
 package com.olcay.b2words
 
 import android.app.Activity
-import android.content.res.Configuration
-import android.graphics.Color
+import android.content.Intent
 import android.graphics.Typeface
 import android.os.Bundle
-import android.util.TypedValue
+import android.view.Gravity
 import android.view.ViewGroup
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
-import android.widget.TextView
 
-/** Uygulama açılınca: bugünün kelimeleri + widget'ı nasıl ekleyeceğinin tarifi. */
+/** Uygulama açılınca: Molly, ilerleme, şu anki kelimeler (Biliyorum tuşuyla), Öğrendiklerim ve widget tarifi. */
 class MainActivity : Activity() {
+
+    private lateinit var ui: Ui
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val night = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
-            Configuration.UI_MODE_NIGHT_YES
-        val bg = if (night) Color.parseColor("#15203A") else Color.parseColor("#F4F7FF")
-        val ink = if (night) Color.parseColor("#E6EAF2") else Color.parseColor("#12324F")
-        val accent = if (night) Color.parseColor("#8FB3FF") else Color.parseColor("#2F5BD3")
-        val muted = if (night) Color.parseColor("#9AA4B8") else Color.parseColor("#5B6475")
-        window.statusBarColor = bg
-        window.navigationBarColor = bg
+        ui = Ui(this)
+        ui.applyWindow()
+    }
 
-        val pad = dp(24)
+    override fun onResume() {
+        super.onResume()
+        render()
+    }
+
+    private fun render() {
+        val words = Words.all(this)
+        val current = Progress.current(this)
+        val known = Progress.known(this)
+        val review = Progress.inReview(this)
+        val pad = ui.dp(24)
+
         val column = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(pad, dp(48), pad, pad)
+            setPadding(pad, ui.dp(40), pad, pad)
         }
 
-        fun text(s: String, size: Float, color: Int, bold: Boolean = false, italic: Boolean = false, top: Int = 0) =
-            TextView(this).apply {
-                text = s
-                setTextColor(color)
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, size)
-                typeface = Typeface.create(Typeface.DEFAULT,
-                    when { bold -> Typeface.BOLD; italic -> Typeface.ITALIC; else -> Typeface.NORMAL })
-                setPadding(0, dp(top), 0, 0)
-                column.addView(this)
-            }
+        // Başlık: Molly
+        column.addView(LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            addView(ImageView(context).apply { setImageResource(R.drawable.molly) },
+                LinearLayout.LayoutParams(ui.dp(64), ui.dp(64)))
+            addView(LinearLayout(context).apply {
+                orientation = LinearLayout.VERTICAL
+                setPadding(ui.dp(12), 0, 0, 0)
+                addView(ui.text("Molly", 28f, ui.ink, Typeface.BOLD))
+                addView(ui.text("B2–C2 English Words", 14f, ui.muted))
+            })
+        })
 
-        val count = Words.lastCount(this)
-        val (day, words) = Words.forDate(this, count)
-        text("B2 Words", 28f, ink, bold = true)
-        text("Bugünün kelimeleri · Gün $day / ${Words.dayCount(this, count)}", 14f, muted, top = 4)
+        // İlerleme
+        val seen = Progress.seenCount(this)
+        column.addView(ui.text(
+            if (review) "Tüm ${words.size} kelime bitti 🎉 Şimdi öğrendiklerini tekrar ediyorsun."
+            else "Öğrenilen: ${known.size}  ·  Görülen: $seen / ${words.size}",
+            15f, ui.ink, top = 20
+        ))
 
-        words.forEachIndexed { i, w ->
-            text("${i + 1}. ${w.word}  ·  ${w.pos}", 20f, accent, bold = true, top = 24)
-            text(w.definition, 16f, ink, top = 4)
-            text("“${w.example}”", 15f, muted, italic = true, top = 4)
+        // Şu anki kelimeler
+        column.addView(ui.text(if (review) "Tekrar kelimeleri" else "Şu anki kelimeler", 18f, ui.ink, Typeface.BOLD, top = 24))
+        val shown = Progress.shownCount(this).coerceAtLeast(3)
+        current.take(shown).forEach { index ->
+            val w = words.getOrNull(index) ?: return@forEach
+            column.addView(LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                background = ui.rounded(ui.card)
+                setPadding(ui.dp(14), ui.dp(12), ui.dp(14), ui.dp(12))
+                addView(LinearLayout(context).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    addView(ui.text(w.word, 20f, ui.accent, Typeface.BOLD),
+                        LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+                    addView(ui.pill(if (review) "Sonraki →" else "✓ Biliyorum", ui.knowText, ui.knowBg) {
+                        Progress.markKnown(this@MainActivity, index)
+                        WordWidget.refreshAll(this@MainActivity)
+                        render()
+                    })
+                })
+                addView(ui.text(if (w.level == "C2") "${w.pos} · C2" else w.pos, 13f, ui.muted))
+                addView(ui.text(w.definition, 16f, ui.ink, top = 4))
+                addView(ui.text("“${w.example}”", 15f, ui.muted, Typeface.ITALIC, top = 4))
+            }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+                .apply { topMargin = ui.dp(10) })
         }
 
-        text("Widget'ı ekle", 18f, ink, bold = true, top = 40)
-        text(
+        // Öğrendiklerim
+        column.addView(ui.pill("📚 Öğrendiklerim (${known.size})  →", ui.bg, ui.accent) {
+            startActivity(Intent(this, LearnedActivity::class.java))
+        }.apply { gravity = Gravity.CENTER; textSize = 16f },
+            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+                .apply { topMargin = ui.dp(24) })
+
+        // Widget tarifi
+        column.addView(ui.text("Widget'ı ekle", 18f, ui.ink, Typeface.BOLD, top = 32))
+        column.addView(ui.text(
             "1. Ana ekranda boş bir yere basılı tut\n" +
-                "2. \"Widget'lar\"a dokun\n" +
-                "3. Listede \"B2 Words\"ü bul\n" +
-                "4. Basılı tutup ana ekrana sürükle\n" +
-                "5. Açılan ekranda 3 ya da 5 kelimeyi seç\n\n" +
-                "Sonradan değiştirmek için widget'a basılı tut → ayarla (kalem simgesi).\n" +
-                "Kelimeler her gece yarısı kendiliğinden değişir. İnternet gerekmez.",
-            15f, muted, top = 8
-        )
+                "2. \"Widget'lar\"a dokun, \"B2 Words\"ü bul\n" +
+                "3. Basılı tutup ana ekrana sürükle\n" +
+                "4. 3 ya da 5 kelimeyi seç\n\n" +
+                "• Bildiğin kelimede \"✓ Biliyorum\"a bas: Öğrendiklerine geçer, yerine yenisi gelir.\n" +
+                "• Her gece yarısı yeni kelimeler gelir.\n" +
+                "• ${words.size} kelimenin hepsi bitince Molly öğrendiklerini tekrar ettirir.\n" +
+                "• Sonradan 3/5 ayarı için widget'a basılı tut → ayarla (kalem).",
+            15f, ui.muted, top = 8
+        ))
 
         setContentView(ScrollView(this).apply {
-            setBackgroundColor(bg)
+            setBackgroundColor(ui.bg)
             addView(column, ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         })
     }
-
-    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 }
