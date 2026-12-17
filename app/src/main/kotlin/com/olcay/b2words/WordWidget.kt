@@ -71,8 +71,8 @@ class WordWidget : AppWidgetProvider() {
             views.setTextViewText(R.id.date, today)
             views.setTextViewText(
                 R.id.mode,
-                if (review) "tekrar · ${Progress.known(context).size} kelime"
-                else "${Progress.known(context).size} öğrenildi"
+                if (review) "tekrar · ${Progress.learned(context).size}"
+                else "${Progress.learned(context).size} öğrenildi"
             )
 
             // 5 kelimede yer daralır: tanım ve örnek tek satıra iner.
@@ -92,7 +92,7 @@ class WordWidget : AppWidgetProvider() {
                 views.setTextViewText(exIds[i], "“${w.example}”")
                 views.setInt(defIds[i], "setMaxLines", lines)
                 views.setInt(exIds[i], "setMaxLines", lines)
-                views.setTextViewText(knowIds[i], if (review) "Sonraki →" else "✓ Biliyorum")
+                views.setTextViewText(knowIds[i], "✓ Biliyorum")
 
                 val know = Intent(context, WordWidget::class.java)
                     .setAction(ACTION_KNOW)

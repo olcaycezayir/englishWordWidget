@@ -10,7 +10,7 @@ import android.widget.BaseAdapter
 import android.widget.LinearLayout
 import android.widget.ListView
 
-/** Öğrendiklerim: en son öğrenilen en üstte. "Geri al" kelimeyi yeniden öğrenilecekler arasına koyar. */
+/** Öğrendiklerim: gün bitince Biliyorum denmemiş kelimeler. En yenisi en üstte. "✓ Biliyorum" listeden siler. */
 class LearnedActivity : Activity() {
 
     private lateinit var ui: Ui
@@ -39,8 +39,8 @@ class LearnedActivity : Activity() {
                         gravity = Gravity.CENTER_VERTICAL
                         addView(ui.text(w.word, 18f, ui.accent, Typeface.BOLD),
                             LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-                        addView(ui.pill("↺ Geri al", ui.muted, ui.card) {
-                            Progress.unmarkKnown(this@LearnedActivity, index)
+                        addView(ui.pill("✓ Biliyorum", ui.knowText, ui.knowBg) {
+                            Progress.markKnown(this@LearnedActivity, index)
                             WordWidget.refreshAll(this@LearnedActivity)
                             reload()
                         })
@@ -70,7 +70,7 @@ class LearnedActivity : Activity() {
     }
 
     private fun reload() {
-        items = Progress.known(this).reversed()
+        items = Progress.learned(this).reversed()
         title.text = if (items.isEmpty()) "Henüz öğrenilen kelime yok" else "Öğrendiklerim (${items.size})"
         adapter.notifyDataSetChanged()
     }
