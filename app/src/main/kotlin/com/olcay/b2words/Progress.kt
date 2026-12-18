@@ -3,142 +3,120 @@ package com.olcay.b2words
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
 import android.content.Context
+import com.olcay.b2words.core.Counts
+import com.olcay.b2words.core.ProgressEngine
+import com.olcay.b2words.core.ProgressState
 import java.time.LocalDate
+import kotlin.random.Random
 
 /**
- * Öğrenme durumu (telefonda saklanır, internet gerekmez).
- *
- *  - current : şu an ekranda olan kelimeler (en fazla 5; 3'lük widget ilk 3'ünü gösterir)
- *  - pos     : listede sıradaki gösterilmemiş kelime
- *  - known   : "✓ Biliyorum" denen kelimeler → SİLİNİR, bir daha gösterilmez, Öğrendiklerim'e GİRMEZ
- *  - learned : gün bitince ekranda kalmış (Biliyorum denmemiş) kelimeler → Öğrendiklerim
- *  - again   : yanlışlıkla silinip geri alınanlar; önce bunlar gösterilir
- *
- * Akış:
- *  - "✓ Biliyorum" → kelime silinir, yerine hemen yenisi gelir.
- *  - Gece yarısı → ekranda gösterilen kelimeler (3 ya da 5) Öğrendiklerim'e geçer, sıradakiler gelir.
- *  - 5000 kelime bitince → widget yalnızca Öğrendiklerim'i sırayla tekrar gösterir.
- *    Tekrarda "✓ Biliyorum" → kelime Öğrendiklerim'den de silinir.
+ * Android tarafı: durumu SharedPreferences'ta saklar, mantığı [ProgressEngine]'e bırakır.
+ * Anahtarlar v1 ile aynıdır (current, known, learned, again, pos, reviewPos, lastDay, count_*),
+ * böylece güncellemede kullanıcı ilerlemesi kaybolmaz; v2 yalnızca yeni anahtarlar ekler.
  */
 object Progress {
-    const val SLOTS = 5
-    const val DEFAULT_COUNT = 3
-    val ALLOWED_COUNTS = listOf(3, 5)
+    const val SMALL_COUNT = 3
+    const val LARGE_COUNT = 5
+    val ALLOWED_COUNTS = listOf(SMALL_COUNT, LARGE_COUNT)
 
-    private fun prefs(c: Context) = c.getSharedPreferences("molly_v2", Context.MODE_PRIVATE)
+    private const val PREFS = "molly_v2"
+    private fun prefs(c: Context) = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
     private fun ints(s: String?): MutableList<Int> =
-        s?.split(",")?.mapNotNull { it.toIntOrNull() }?.toMutableList() ?: mutableListOf()
+        s?.split(",")?.mapNotNull { it.trim().toIntOrNull() }?.toMutableList() ?: mutableListOf()
 
     private fun str(list: List<Int>) = list.joinToString(",")
 
-    // ---------- Widget başına 3/5 ayarı ----------
-    fun countFor(c: Context, widgetId: Int) = prefs(c).getInt("count_$widgetId", DEFAULT_COUNT)
-    fun setCountFor(c: Context, widgetId: Int, n: Int) = prefs(c).edit().putInt("count_$widgetId", n).apply()
-    fun removeWidget(c: Context, widgetId: Int) = prefs(c).edit().remove("count_$widgetId").apply()
+    // ---------- Widget ayarları ----------
+    /** Small widget'ta kullanıcı (v1'den kalan) 5 seçmiş olabilir; Large her zaman 5. */
+    fun smallCount(c: Context, widgetId: Int) = prefs(c).getInt("count_$widgetId", SMALL_COUNT)
+    fun setSmallCount(c: Context, widgetId: Int, n: Int) = prefs(c).edit().putInt("count_$widgetId", n).apply()
 
-    /** Ekrandaki widget'ların en büyük kelime sayısı (gece kaç kelimenin Öğrendiklerim'e geçeceği). */
+    fun isEditing(c: Context, widgetId: Int) = prefs(c).getBoolean("edit_$widgetId", false)
+    fun setEditing(c: Context, widgetId: Int, on: Boolean) = prefs(c).edit().putBoolean("edit_$widgetId", on).apply()
+
+    fun removeWidget(c: Context, widgetId: Int) =
+        prefs(c).edit().remove("count_$widgetId").remove("edit_$widgetId").apply()
+
+    fun smallIds(c: Context): IntArray =
+        AppWidgetManager.getInstance(c).getAppWidgetIds(ComponentName(c, WordWidget::class.java))
+
+    fun largeIds(c: Context): IntArray =
+        AppWidgetManager.getInstance(c).getAppWidgetIds(ComponentName(c, WordWidgetLarge::class.java))
+
+    /**
+     * Gün sonunda kaç kelimenin öğrenilmiş sayılacağı: yalnız Small → 3, Large varsa → 5.
+     * İkisi birlikte → ilk 3 ortak olduğu için yine 5 (aynı kelime iki kez sayılmaz).
+     */
     fun shownCount(c: Context): Int {
-        val ids = AppWidgetManager.getInstance(c).getAppWidgetIds(ComponentName(c, WordWidget::class.java))
-        return ids.maxOfOrNull { countFor(c, it) } ?: DEFAULT_COUNT
+        val counts = smallIds(c).map { smallCount(c, it) } + largeIds(c).map { LARGE_COUNT }
+        return counts.maxOrNull() ?: SMALL_COUNT
     }
 
-    // ---------- Okuma ----------
-    @Synchronized
-    fun current(c: Context): List<Int> {
-        ensureToday(c)
-        return ints(prefs(c).getString("current", null))
-    }
-
-    @Synchronized fun known(c: Context): List<Int> = ints(prefs(c).getString("known", null))
-    @Synchronized fun learned(c: Context): List<Int> = ints(prefs(c).getString("learned", null))
-
-    fun seenCount(c: Context): Int = minOf(prefs(c).getInt("pos", 0), Words.all(c).size)
-    fun inReview(c: Context): Boolean = prefs(c).getInt("pos", 0) >= Words.all(c).size
-
-    // ---------- Gün değişimi ----------
-    /** Gün değiştiyse ekranda gösterilmiş kelimeleri Öğrendiklerim'e taşır, boşlukları doldurur. */
-    @Synchronized
-    fun ensureToday(c: Context) {
+    // ---------- Durum ----------
+    private fun load(c: Context): ProgressState {
         val p = prefs(c)
-        val today = LocalDate.now().toEpochDay()
-        val last = p.getLong("lastDay", Long.MIN_VALUE)
-        val current = ints(p.getString("current", null))
-        if (last != today) {
-            if (last != Long.MIN_VALUE) {
-                val known = ints(p.getString("known", null))
-                val learned = ints(p.getString("learned", null))
-                repeat(minOf(shownCount(c), current.size)) {
-                    val i = current.removeAt(0)
-                    // Biliyorum denenler asla Öğrendiklerim'e girmez; tekrardaki kelime zaten oradadır.
-                    if (i !in known && i !in learned) learned.add(i)
-                }
-                p.edit().putString("learned", str(learned)).apply()
-            }
-            p.edit().putLong("lastDay", today).apply()
-        }
-        fill(c, current)
+        return ProgressState(
+            current = ints(p.getString("current", null)),
+            known = ints(p.getString("known", null)),
+            learned = ints(p.getString("learned", null)),
+            again = ints(p.getString("again", null)),
+            pos = p.getInt("pos", 0),
+            reviewPos = p.getInt("reviewPos", 0),
+            lastDay = if (p.contains("lastDay")) p.getLong("lastDay", 0L).takeIf { it != Long.MIN_VALUE } else null,
+            reviewId = if (p.contains("reviewId")) p.getInt("reviewId", -1).takeIf { it >= 0 } else null,
+            prevReviewId = if (p.contains("prevReviewId")) p.getInt("prevReviewId", -1).takeIf { it >= 0 } else null,
+        )
     }
 
-    // ---------- Biliyorum ----------
-    /** Kelimeyi siler: Öğrendiklerim'e girmez (oradaysa çıkar), yerine yenisi gelir. */
-    @Synchronized
-    fun markKnown(c: Context, index: Int) {
-        val p = prefs(c)
-        val known = ints(p.getString("known", null)).apply { if (index !in this) add(index) }
-        val learned = ints(p.getString("learned", null)).apply { remove(index) }
-        val current = ints(p.getString("current", null)).apply { remove(index) }
-        p.edit().putString("known", str(known)).putString("learned", str(learned)).apply()
-        fill(c, current)
+    private fun save(c: Context, s: ProgressState) {
+        val ed = prefs(c).edit()
+            .putString("current", str(s.current))
+            .putString("known", str(s.known))
+            .putString("learned", str(s.learned))
+            .putString("again", str(s.again))
+            .putInt("pos", s.pos)
+            .putInt("reviewPos", s.reviewPos)
+            .putInt("reviewId", s.reviewId ?: -1)
+            .putInt("prevReviewId", s.prevReviewId ?: -1)
+        s.lastDay?.let { ed.putLong("lastDay", it) }
+        ed.commit() // senkron yazım: art arda dokunuşlarda her işlem bir öncekinin sonucunu görür
     }
 
-    /** Yanlışlıkla silineni geri al: kelime tekrar gösterilecekler sırasının en önüne girer. */
-    @Synchronized
-    fun undoKnown(c: Context, index: Int) {
-        val p = prefs(c)
-        val known = ints(p.getString("known", null)).apply { remove(index) }
-        val again = ints(p.getString("again", null)).apply { if (index !in this) add(0, index) }
-        p.edit().putString("known", str(known)).putString("again", str(again)).apply()
-        fill(c, ints(p.getString("current", null)))
-    }
+    private fun engine(c: Context, today: Long) =
+        ProgressEngine(Words.total(c), Random(today * 31 + 7))
 
-    // ---------- Doldurma ----------
-    private fun fill(c: Context, current: MutableList<Int>) {
-        val p = prefs(c)
-        val size = Words.all(c).size
-        val known = ints(p.getString("known", null))
-        val learned = ints(p.getString("learned", null))
-        val again = ints(p.getString("again", null))
-        var pos = p.getInt("pos", 0)
-        var reviewPos = p.getInt("reviewPos", 0)
+    private fun today() = LocalDate.now().toEpochDay()
 
-        current.removeAll { it in known }
-
-        fun next(): Int? {
-            while (again.isNotEmpty()) {
-                val i = again.removeAt(0)
-                if (i !in current && i !in known) return i
+    /** Tüm okuma/yazma bu kilit altında: widget dokunuşları ve gece yenilemesi çakışmaz. */
+    private inline fun <T> withState(c: Context, block: (ProgressEngine, ProgressState) -> T): T =
+        synchronized(this) {
+            val t = today()
+            val s = load(c)
+            val e = engine(c, t)
+            if (e.ensureDay(s, t, shownCount(c))) {
+                // Yeni gün: tüm widget'lar normal moda döner.
+                val ed = prefs(c).edit()
+                (smallIds(c) + largeIds(c)).forEach { ed.putBoolean("edit_$it", false) }
+                ed.apply()
             }
-            while (pos < size) {
-                val i = pos++
-                if (i !in known && i !in current && i !in learned) return i
-            }
-            // 5000 kelime bitti → yalnızca Öğrendiklerim sırayla tekrar edilir.
-            if (learned.isEmpty()) return null
-            repeat(learned.size) {
-                val i = learned[reviewPos % learned.size]
-                reviewPos = (reviewPos + 1) % learned.size
-                if (i !in current) return i
-            }
-            return null
+            val r = block(e, s)
+            save(c, s)
+            r
         }
 
-        while (current.size < SLOTS) current.add(next() ?: break)
-        p.edit()
-            .putString("current", str(current))
-            .putString("again", str(again))
-            .putInt("pos", pos)
-            .putInt("reviewPos", reviewPos)
-            .apply()
+    data class Snapshot(val current: List<Int>, val reviewId: Int?, val counts: Counts, val exhausted: Boolean)
+
+    fun snapshot(c: Context): Snapshot = withState(c) { e, s ->
+        Snapshot(s.current.toList(), s.reviewId, e.counts(s), e.poolExhausted(s))
     }
+
+    /** Widget eksi ikonu: yalnız satırda hâlâ aynı kelime varsa uygulanır. */
+    fun replace(c: Context, slot: Int, wordId: Int): Boolean = withState(c) { e, s -> e.replace(s, slot, wordId) }
+
+    fun markKnown(c: Context, wordId: Int) = withState(c) { e, s -> e.markKnown(s, wordId) }
+    fun undoKnown(c: Context, wordId: Int) = withState(c) { e, s -> e.undoKnown(s, wordId) }
+
+    fun known(c: Context): List<Int> = withState(c) { _, s -> s.known.toList() }
+    fun learned(c: Context): List<Int> = withState(c) { _, s -> s.learned.toList() }
 }

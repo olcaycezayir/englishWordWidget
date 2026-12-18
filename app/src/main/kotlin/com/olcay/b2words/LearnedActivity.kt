@@ -30,7 +30,7 @@ class LearnedActivity : Activity() {
             override fun getItemId(position: Int) = items[position].toLong()
             override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
                 val index = items[position]
-                val w = words[index]
+                val w = Words.byId(this@LearnedActivity, index) ?: words[0]
                 return LinearLayout(this@LearnedActivity).apply {
                     orientation = LinearLayout.VERTICAL
                     setPadding(ui.dp(20), ui.dp(12), ui.dp(20), ui.dp(12))
@@ -41,11 +41,11 @@ class LearnedActivity : Activity() {
                             LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
                         addView(ui.pill("✓ Biliyorum", ui.knowText, ui.knowBg) {
                             Progress.markKnown(this@LearnedActivity, index)
-                            WordWidget.refreshAll(this@LearnedActivity)
+                            Widgets.refreshAll(this@LearnedActivity)
                             reload()
                         })
                     })
-                    addView(ui.text(if (w.level == "C2") "${w.pos} · C2" else w.pos, 12f, ui.muted))
+                    addView(ui.text("${w.type} · ${w.level}", 12f, ui.muted))
                     addView(ui.text(w.definition, 15f, ui.ink, top = 2))
                     addView(ui.text("“${w.example}”", 14f, ui.muted, Typeface.ITALIC, top = 2))
                 }

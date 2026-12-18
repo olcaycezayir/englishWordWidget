@@ -28,10 +28,11 @@ class MainActivity : Activity() {
 
     private fun render() {
         val words = Words.all(this)
-        val current = Progress.current(this)
+        val snap = Progress.snapshot(this)
+        val current = snap.current
         val known = Progress.known(this)
         val learned = Progress.learned(this)
-        val review = Progress.inReview(this)
+        val review = snap.exhausted
         val pad = ui.dp(24)
 
         val column = LinearLayout(this).apply {
@@ -54,18 +55,17 @@ class MainActivity : Activity() {
         })
 
         // İlerleme
-        val seen = Progress.seenCount(this)
         column.addView(ui.text(
             if (review) "Tüm ${words.size} kelime bitti 🎉 Molly şimdi Öğrendiklerini tekrar ettiriyor."
-            else "Görülen: $seen / ${words.size}\nÖğrendiklerim: ${learned.size}  ·  Bildiklerim (silindi): ${known.size}",
+            else "Öğrendiklerim: ${snap.counts.learned}  ·  Kalan: ${snap.counts.remaining}\nZaten bildiklerim: ${known.size}",
             15f, ui.ink, top = 20
         ))
 
         // Şu anki kelimeler
-        column.addView(ui.text(if (review) "Tekrar kelimeleri" else "Şu anki kelimeler", 18f, ui.ink, Typeface.BOLD, top = 24))
+        column.addView(ui.text(if (review) "Tekrar kelimeleri" else "Bugünün kelimeleri", 18f, ui.ink, Typeface.BOLD, top = 24))
         val shown = Progress.shownCount(this).coerceAtLeast(3)
-        current.take(shown).forEach { index ->
-            val w = words.getOrNull(index) ?: return@forEach
+        current.take(shown).forEachIndexed { slot, index ->
+            val w = words.getOrNull(index) ?: return@forEachIndexed
             column.addView(LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 background = ui.rounded(ui.card)
@@ -76,12 +76,12 @@ class MainActivity : Activity() {
                     addView(ui.text(w.word, 20f, ui.accent, Typeface.BOLD),
                         LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
                     addView(ui.pill("✓ Biliyorum", ui.knowText, ui.knowBg) {
-                        Progress.markKnown(this@MainActivity, index)
-                        WordWidget.refreshAll(this@MainActivity)
+                        Progress.replace(this@MainActivity, slot, index)
+                        Widgets.refreshAll(this@MainActivity)
                         render()
                     })
                 })
-                addView(ui.text(if (w.level == "C2") "${w.pos} · C2" else w.pos, 13f, ui.muted))
+                addView(ui.text("${w.type} · ${w.level}", 13f, ui.muted))
                 addView(ui.text(w.definition, 16f, ui.ink, top = 4))
                 addView(ui.text("“${w.example}”", 15f, ui.muted, Typeface.ITALIC, top = 4))
             }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
@@ -109,7 +109,7 @@ class MainActivity : Activity() {
                         LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
                     addView(ui.pill("↺ Geri al", ui.muted, ui.card) {
                         Progress.undoKnown(this@MainActivity, index)
-                        WordWidget.refreshAll(this@MainActivity)
+                        Widgets.refreshAll(this@MainActivity)
                         render()
                     })
                 })
@@ -121,12 +121,13 @@ class MainActivity : Activity() {
         column.addView(ui.text(
             "1. Ana ekranda boş bir yere basılı tut\n" +
                 "2. \"Widget'lar\"a dokun, \"B2 Words\"ü bul\n" +
-                "3. Basılı tutup ana ekrana sürükle\n" +
-                "4. 3 ya da 5 kelimeyi seç\n\n" +
-                "• Bildiğin kelimede \"✓ Biliyorum\"a bas: kelime silinir, yerine yenisi gelir.\n" +
-                "• Bilmediğin kelimeler gün bitince Öğrendiklerim'e geçer, yeni kelimeler gelir.\n" +
-                "• ${words.size} kelimenin hepsi bitince Molly sadece Öğrendiklerim'i tekrar ettirir.\n" +
-                "• Sonradan 3/5 ayarı için widget'a basılı tut → ayarla (kalem).",
+                "3. \"Today's words · 3+1\" ya da \"· 5+1\"i ana ekrana sürükle\n\n" +
+                "• Sağ üstteki kaleme dokun → kelimelerin solunda kırmızı eksi çıkar.\n" +
+                "• Eksi = \"bunu zaten biliyorum\": kelime silinir, aynı satıra yenisi gelir.\n" +
+                "• Bitince onay (✓) ikonuna dokun.\n" +
+                "• Silmediğin kelimeler gün bitince Öğrendiklerim'e geçer.\n" +
+                "• En alttaki REVIEW, öğrendiklerinden her gün bir kelimeyi tekrar ettirir.\n" +
+                "• ${words.size} kelimenin hepsi bitince Molly sadece Öğrendiklerim'i tekrar ettirir.",
             15f, ui.muted, top = 8
         ))
 

@@ -1,38 +1,54 @@
 package com.olcay.b2words
 
 import android.content.Context
+import org.json.JSONArray
 
-/** level: "B2–C1" ya da "C2" */
+/** Tek bir kelime kaydı (assets/words.json). [id] kalıcıdır; kullanıcı ilerlemesi bu ID'lerle saklanır. */
 data class Word(
+    val id: Int,
     val word: String,
-    val pos: String,
+    val type: String,
+    val level: String,        // B1 / B2 / C1 / C2
     val definition: String,
     val example: String,
-    val level: String,
+    val highlight: String,    // örnek cümlede vurgulanacak gerçek (çekimli) biçim
 )
 
-/** Kelime listesi (assets/words.txt). Sıra dosyadaki sıradır; C2'ler liste boyunca dengeli dağıtılmıştır. */
+/** Kelime veri seti: tamamen çevrimdışı, uygulamanın içinde. Kullanıcı ilerlemesinden ayrı tutulur. */
 object Words {
     @Volatile
     private var cache: List<Word>? = null
 
-    /** Satır biçimi: kelime|tür|tanım|örnek cümle|seviye (seviye yoksa B2–C1 sayılır) */
     fun all(context: Context): List<Word> {
         cache?.let { return it }
-        val list = context.assets.open("words.txt").bufferedReader().useLines { lines ->
-            lines.map { it.trim() }
-                .filter { it.isNotEmpty() && !it.startsWith("#") }
-                .mapNotNull { line ->
-                    val p = line.split("|").map { it.trim() }
-                    when (p.size) {
-                        4 -> Word(p[0], p[1], p[2], p[3], "B2–C1")
-                        5 -> Word(p[0], p[1], p[2], p[3], if (p[4] == "C2") "C2" else "B2–C1")
-                        else -> null
-                    }
-                }
-                .toList()
+        synchronized(this) {
+            cache?.let { return it }
+            val json = context.assets.open("words.json").bufferedReader().use { it.readText() }
+            val arr = JSONArray(json)
+            val list = ArrayList<Word>(arr.length())
+            for (i in 0 until arr.length()) {
+                val o = arr.getJSONObject(i)
+                list.add(
+                    Word(
+                        id = o.getInt("id"),
+                        word = o.getString("word"),
+                        type = o.getString("type"),
+                        level = o.getString("level"),
+                        definition = o.getString("definition"),
+                        example = o.getString("example"),
+                        highlight = o.optString("highlight", ""),
+                    )
+                )
+            }
+            // ID = konum olacak şekilde sırala (ilerleme verisi ID ile tutulur).
+            list.sortBy { it.id }
+            cache = list
+            return list
         }
-        cache = list
-        return list
     }
+
+    fun byId(context: Context, id: Int): Word? = all(context).getOrNull(id)?.takeIf { it.id == id }
+        ?: all(context).firstOrNull { it.id == id }
+
+    fun total(context: Context) = all(context).size
 }

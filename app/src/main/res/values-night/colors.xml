@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Koyu tema: aynı renk mantığı, koyu yüzeyler ve yeterli kontrast -->
 <resources>
-    <color name="bg">#15203A</color>
-    <color name="ink">#E6EAF2</color>
-    <color name="accent">#8FB3FF</color>
-    <color name="muted">#9AA4B8</color>
-    <color name="ribbon">#8FB3FF</color>
-    <color name="ribbon_text">#15203A</color>
-    <color name="pill">#22304F</color>
-    <color name="know_bg">#1F3B33</color>
-    <color name="know_text">#8EE0AE</color>
+    <color name="w_bg">#1A1C23</color>
+    <color name="w_title">#ECEEF6</color>
+    <color name="w_word">#ECEEF6</color>
+    <color name="w_definition">#D9DCE4</color>
+    <color name="w_meta">#9CA3AF</color>
+    <color name="w_example">#A9B0BE</color>
+    <color name="w_accent">#8DAAFF</color>
+    <color name="w_divider">#2F333D</color>
+    <color name="w_review_bg">#163A33</color>
+    <color name="w_review_accent">#6EDDC6</color>
+    <color name="w_progress_fill">#40C3AC</color>
+    <color name="w_progress_track">#2C3B62</color>
+    <color name="w_learned_text">#6EDDC6</color>
+    <color name="w_left_text">#8DAAFF</color>
+    <color name="w_remove">#F28B82</color>
+    <color name="paw">#9DB6FF</color>
 </resources>

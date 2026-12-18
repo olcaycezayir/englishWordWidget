@@ -1,401 +1,591 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Çalışma zamanı düzeni: 5 satır; Small ilk 3'ünü gösterir. Bu dosya v2/gen_layouts.py ile üretilir. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/root"
+    android:id="@android:id/background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/widget_bg">
+    android:background="@drawable/widget_bg"
+    android:clipToOutline="true">
 
-    <!-- Molly filigranı: sağ altta, çok silik; yazıların okunmasını engellemez -->
+    <!-- Arka plan: Molly'nin pati izleri (sol üst köşeye doğru yürür, kısmen taşar). Yerleşim tüketmez. -->
     <ImageView
-        android:layout_width="110dp"
-        android:layout_height="110dp"
-        android:layout_gravity="bottom|end"
-        android:layout_marginEnd="-8dp"
-        android:layout_marginBottom="-10dp"
-        android:alpha="0.17"
+        android:layout_width="150dp"
+        android:layout_height="116dp"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="-8dp"
+        android:layout_marginTop="-9dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/paws" />
+
+    <!-- Arka plan: Molly, çok silik -->
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="-10dp"
+        android:alpha="0.07"
+        android:importantForAccessibility="no"
         android:src="@drawable/molly" />
 
     <LinearLayout
+        android:id="@+id/content"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="14dp">
+        android:paddingStart="@dimen/widget_padding"
+        android:paddingEnd="@dimen/widget_padding"
+        android:paddingTop="10dp"
+        android:paddingBottom="@dimen/widget_padding">
 
+        <!-- Başlık: menu_book · Today's words · tarih · kalem/onay -->
         <LinearLayout
+            android:id="@+id/header"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical">
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
             <ImageView
-                android:layout_width="20dp"
-                android:layout_height="20dp"
-                android:src="@drawable/molly" />
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_menu_book"
+                android:tint="@color/w_accent" />
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="6dp"
-                android:text="Molly"
-                android:textColor="@color/ink"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-            <TextView
-                android:id="@+id/mode"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:layout_marginStart="6dp"
+                android:layout_marginStart="10dp"
                 android:maxLines="1"
                 android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="11sp" />
+                android:fontFamily="sans-serif"
+                android:text="Today\'s words"
+                android:textColor="@color/w_title"
+                android:textSize="18sp"
+                android:textStyle="bold" />
             <TextView
                 android:id="@+id/date"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/ribbon"
-                android:paddingStart="8dp"
-                android:paddingEnd="8dp"
-                android:paddingTop="2dp"
-                android:paddingBottom="2dp"
-                android:textColor="@color/ribbon_text"
-                android:textSize="11sp"
-                android:textStyle="bold" />
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="4dp"
+                android:maxLines="1"
+                android:fontFamily="sans-serif"
+                android:textColor="@color/w_meta"
+                android:textSize="14sp" />
+            <ImageView
+                android:id="@+id/btn_edit"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="-8dp"
+                android:padding="8dp"
+                android:contentDescription="@string/cd_edit"
+                android:src="@drawable/ic_edit"
+                android:tint="@color/w_accent"
+                android:background="?android:attr/selectableItemBackgroundBorderless" />
         </LinearLayout>
 
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="5dp"
+            android:layout_marginTop="4dp"
+            android:minHeight="5dp"
+            android:maxHeight="5dp"
+            android:max="1000"
+            android:progress="0"
+            android:progressDrawable="@drawable/progress_bar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/learned_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/w_learned_text"
+                android:textSize="13sp" />
+            <TextView
+                android:id="@+id/left_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/w_left_text"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Kelimeler: kalan alanı kullanır; sığmazsa REVIEW değil, bu alan kırpılır -->
+        <LinearLayout
+            android:id="@+id/words"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical">
         <LinearLayout
             android:id="@+id/slot1"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/slot_gap"
             android:orientation="vertical">
             <LinearLayout
+                android:id="@+id/row1"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-                <TextView
-                    android:id="@+id/word1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:maxLines="1"
-                    android:ellipsize="end"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:id="@+id/pos1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:background="@drawable/pill"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
-                    android:maxLines="1"
-                    android:textColor="@color/muted"
-                    android:textSize="10sp" />
-                <View
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/remove1"
+                    android:layout_width="48dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="-12dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone"
+                    android:contentDescription="@string/cd_remove"
+                    android:src="@drawable/ic_remove_circle"
+                    android:tint="@color/w_remove"
+                    android:background="?android:attr/selectableItemBackgroundBorderless" />
+                <LinearLayout
                     android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_weight="1" />
-                <TextView
-                    android:id="@+id/know1"
-                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/know_button"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp"
-                    android:paddingTop="3dp"
-                    android:paddingBottom="3dp"
-                    android:text="✓ Biliyorum"
-                    android:textColor="@color/know_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/word1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_word"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                        <TextView android:id="@+id/meta1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:maxLines="1"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_meta"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/def1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_definition"
+                        android:textSize="14sp" />
+                    <TextView android:id="@+id/ex1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_example"
+                        android:textSize="14sp" />
+                </LinearLayout>
             </LinearLayout>
-            <TextView
-                android:id="@+id/def1"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/ink"
-                android:textSize="13sp" />
-            <TextView
-                android:id="@+id/ex1"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="12sp"
-                android:textStyle="italic" />
         </LinearLayout>
         <LinearLayout
             android:id="@+id/slot2"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/slot_gap"
             android:orientation="vertical">
+            <View android:id="@+id/divider2"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/w_divider" />
             <LinearLayout
+                android:id="@+id/row2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-                <TextView
-                    android:id="@+id/word2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:maxLines="1"
-                    android:ellipsize="end"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:id="@+id/pos2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:background="@drawable/pill"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
-                    android:maxLines="1"
-                    android:textColor="@color/muted"
-                    android:textSize="10sp" />
-                <View
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/remove2"
+                    android:layout_width="48dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="-12dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone"
+                    android:contentDescription="@string/cd_remove"
+                    android:src="@drawable/ic_remove_circle"
+                    android:tint="@color/w_remove"
+                    android:background="?android:attr/selectableItemBackgroundBorderless" />
+                <LinearLayout
                     android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_weight="1" />
-                <TextView
-                    android:id="@+id/know2"
-                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/know_button"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp"
-                    android:paddingTop="3dp"
-                    android:paddingBottom="3dp"
-                    android:text="✓ Biliyorum"
-                    android:textColor="@color/know_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/word2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_word"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                        <TextView android:id="@+id/meta2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:maxLines="1"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_meta"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/def2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_definition"
+                        android:textSize="14sp" />
+                    <TextView android:id="@+id/ex2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_example"
+                        android:textSize="14sp" />
+                </LinearLayout>
             </LinearLayout>
-            <TextView
-                android:id="@+id/def2"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/ink"
-                android:textSize="13sp" />
-            <TextView
-                android:id="@+id/ex2"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="12sp"
-                android:textStyle="italic" />
         </LinearLayout>
         <LinearLayout
             android:id="@+id/slot3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/slot_gap"
             android:orientation="vertical">
+            <View android:id="@+id/divider3"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/w_divider" />
             <LinearLayout
+                android:id="@+id/row3"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-                <TextView
-                    android:id="@+id/word3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:maxLines="1"
-                    android:ellipsize="end"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:id="@+id/pos3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:background="@drawable/pill"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
-                    android:maxLines="1"
-                    android:textColor="@color/muted"
-                    android:textSize="10sp" />
-                <View
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/remove3"
+                    android:layout_width="48dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="-12dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone"
+                    android:contentDescription="@string/cd_remove"
+                    android:src="@drawable/ic_remove_circle"
+                    android:tint="@color/w_remove"
+                    android:background="?android:attr/selectableItemBackgroundBorderless" />
+                <LinearLayout
                     android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_weight="1" />
-                <TextView
-                    android:id="@+id/know3"
-                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/know_button"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp"
-                    android:paddingTop="3dp"
-                    android:paddingBottom="3dp"
-                    android:text="✓ Biliyorum"
-                    android:textColor="@color/know_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/word3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_word"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                        <TextView android:id="@+id/meta3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:maxLines="1"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_meta"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/def3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_definition"
+                        android:textSize="14sp" />
+                    <TextView android:id="@+id/ex3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_example"
+                        android:textSize="14sp" />
+                </LinearLayout>
             </LinearLayout>
-            <TextView
-                android:id="@+id/def3"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/ink"
-                android:textSize="13sp" />
-            <TextView
-                android:id="@+id/ex3"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="12sp"
-                android:textStyle="italic" />
         </LinearLayout>
         <LinearLayout
             android:id="@+id/slot4"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/slot_gap"
             android:orientation="vertical">
+            <View android:id="@+id/divider4"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/w_divider" />
             <LinearLayout
+                android:id="@+id/row4"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-                <TextView
-                    android:id="@+id/word4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:maxLines="1"
-                    android:ellipsize="end"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:id="@+id/pos4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:background="@drawable/pill"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
-                    android:maxLines="1"
-                    android:textColor="@color/muted"
-                    android:textSize="10sp" />
-                <View
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/remove4"
+                    android:layout_width="48dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="-12dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone"
+                    android:contentDescription="@string/cd_remove"
+                    android:src="@drawable/ic_remove_circle"
+                    android:tint="@color/w_remove"
+                    android:background="?android:attr/selectableItemBackgroundBorderless" />
+                <LinearLayout
                     android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_weight="1" />
-                <TextView
-                    android:id="@+id/know4"
-                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/know_button"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp"
-                    android:paddingTop="3dp"
-                    android:paddingBottom="3dp"
-                    android:text="✓ Biliyorum"
-                    android:textColor="@color/know_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/word4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_word"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                        <TextView android:id="@+id/meta4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:maxLines="1"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_meta"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/def4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_definition"
+                        android:textSize="14sp" />
+                    <TextView android:id="@+id/ex4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_example"
+                        android:textSize="14sp" />
+                </LinearLayout>
             </LinearLayout>
-            <TextView
-                android:id="@+id/def4"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/ink"
-                android:textSize="13sp" />
-            <TextView
-                android:id="@+id/ex4"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:maxLines="2"
-                android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="12sp"
-                android:textStyle="italic" />
         </LinearLayout>
         <LinearLayout
             android:id="@+id/slot5"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/slot_gap"
             android:orientation="vertical">
+            <View android:id="@+id/divider5"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/w_divider" />
+            <LinearLayout
+                android:id="@+id/row5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:id="@+id/remove5"
+                    android:layout_width="48dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="-12dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone"
+                    android:contentDescription="@string/cd_remove"
+                    android:src="@drawable/ic_remove_circle"
+                    android:tint="@color/w_remove"
+                    android:background="?android:attr/selectableItemBackgroundBorderless" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/word5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_word"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+                        <TextView android:id="@+id/meta5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:maxLines="1"
+                            android:fontFamily="sans-serif"
+                            android:textColor="@color/w_meta"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/def5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_definition"
+                        android:textSize="14sp" />
+                    <TextView android:id="@+id/ex5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/w_example"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        </LinearLayout>
+
+        <!-- REVIEW kartı: her zaman en altta -->
+        <LinearLayout
+            android:id="@+id/review"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/review_bg"
+            android:orientation="vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="9dp"
+            android:paddingBottom="10dp">
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_sync"
+                    android:tint="@color/w_review_accent" />
                 <TextView
-                    android:id="@+id/word5"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:fontFamily="sans-serif"
+                    android:letterSpacing="0.06"
+                    android:text="REVIEW"
+                    android:textColor="@color/w_review_accent"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/rword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
                     android:maxLines="1"
                     android:ellipsize="end"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
+                    android:fontFamily="sans-serif"
+                    android:textColor="@color/w_word"
+                    android:textSize="17sp"
                     android:textStyle="bold" />
                 <TextView
-                    android:id="@+id/pos5"
+                    android:id="@+id/rmeta"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:background="@drawable/pill"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
+                    android:layout_marginStart="8dp"
                     android:maxLines="1"
-                    android:textColor="@color/muted"
-                    android:textSize="10sp" />
-                <View
-                    android:layout_width="0dp"
-                    android:layout_height="1dp"
-                    android:layout_weight="1" />
-                <TextView
-                    android:id="@+id/know5"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:background="@drawable/know_button"
-                    android:paddingStart="8dp"
-                    android:paddingEnd="8dp"
-                    android:paddingTop="3dp"
-                    android:paddingBottom="3dp"
-                    android:text="✓ Biliyorum"
-                    android:textColor="@color/know_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+                    android:fontFamily="sans-serif"
+                    android:textColor="@color/w_meta"
+                    android:textSize="14sp" />
             </LinearLayout>
             <TextView
-                android:id="@+id/def5"
+                android:id="@+id/rdef"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:maxLines="2"
+                android:maxLines="1"
                 android:ellipsize="end"
-                android:textColor="@color/ink"
-                android:textSize="13sp" />
+                android:fontFamily="sans-serif"
+                android:textColor="@color/w_definition"
+                android:textSize="14sp" />
             <TextView
-                android:id="@+id/ex5"
+                android:id="@+id/rex"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:maxLines="2"
+                android:maxLines="1"
                 android:ellipsize="end"
-                android:textColor="@color/muted"
-                android:textSize="12sp"
-                android:textStyle="italic" />
+                android:fontFamily="sans-serif"
+                android:textColor="@color/w_example"
+                android:textSize="14sp" />
         </LinearLayout>
     </LinearLayout>
 </FrameLayout>

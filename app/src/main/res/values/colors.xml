@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Açık tema (spesifikasyondaki palet). Dinamik sistem renkleri bilinçli olarak kullanılmıyor:
+     mavi (yeni kelime) / mint (tekrar, öğrenilen) ayrımı her temada korunur. -->
 <resources>
-    <color name="bg">#F4F7FF</color>
-    <color name="ink">#12324F</color>
-    <color name="accent">#2F5BD3</color>
-    <color name="muted">#5B6475</color>
-    <color name="ribbon">#2F5BD3</color>
-    <color name="ribbon_text">#FFFFFF</color>
-    <color name="pill">#E3EAFB</color>
-    <color name="know_bg">#DDF3E4</color>
-    <color name="know_text">#1E7A44</color>
+    <color name="w_bg">#FAFAFC</color>
+    <color name="w_title">#13162B</color>
+    <color name="w_word">#13162B</color>
+    <color name="w_definition">#202124</color>
+    <color name="w_meta">#6B7280</color>
+    <color name="w_example">#626978</color>
+    <color name="w_accent">#2855DC</color>
+    <color name="w_divider">#DFE3EA</color>
+    <color name="w_review_bg">#DDF7EF</color>
+    <color name="w_review_accent">#007D6B</color>
+    <color name="w_progress_fill">#40C3AC</color>
+    <color name="w_progress_track">#CEDFFF</color>
+    <color name="w_learned_text">#007D6B</color>
+    <color name="w_left_text">#2855DC</color>
+    <color name="w_remove">#D93025</color>
+    <color name="paw">#2855DC</color>
 </resources>

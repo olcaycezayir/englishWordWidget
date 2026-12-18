@@ -4,32 +4,51 @@ import android.app.AlarmManager
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
-import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.view.View
-import android.widget.RemoteViews
+import android.os.Bundle
 import java.time.LocalDate
 import java.time.ZoneId
-import java.time.format.DateTimeFormatter
-import java.util.Locale
 
-class WordWidget : AppWidgetProvider() {
+/** Small: 3 yeni + 1 tekrar (v1'de 5 seçilmiş widget'lar 5'i korur). Sınıf adı v1 ile aynı: ana ekrandaki widget'lar çalışmaya devam eder. */
+class WordWidget : BaseWordWidget() {
+    override fun newWordCount(context: Context, widgetId: Int) = Progress.smallCount(context, widgetId)
+}
+
+/** Large: 5 yeni + 1 tekrar. */
+class WordWidgetLarge : BaseWordWidget() {
+    override fun newWordCount(context: Context, widgetId: Int) = Progress.LARGE_COUNT
+}
+
+abstract class BaseWordWidget : AppWidgetProvider() {
+
+    abstract fun newWordCount(context: Context, widgetId: Int): Int
 
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
-        ids.forEach { manager.updateAppWidget(it, buildViews(context, it)) }
-        scheduleMidnight(context)
+        Widgets.refreshAll(context)
+    }
+
+    override fun onAppWidgetOptionsChanged(context: Context, manager: AppWidgetManager, id: Int, options: Bundle) {
+        // Yeniden boyutlandırma: yeni yüksekliğe göre yerleşim yoğunluğunu yeniden hesapla.
+        Widgets.update(context, manager, id, javaClass, newWordCount(context, id))
     }
 
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
+        val widgetId = intent.getIntExtra(Widgets.EXTRA_WIDGET, AppWidgetManager.INVALID_APPWIDGET_ID)
         when (intent.action) {
-            ACTION_KNOW -> {
-                val index = intent.getIntExtra(EXTRA_WORD, -1)
-                if (index >= 0) Progress.markKnown(context, index)
-                refreshAll(context)
+            Widgets.ACTION_TOGGLE_EDIT -> if (widgetId != AppWidgetManager.INVALID_APPWIDGET_ID) {
+                Progress.setEditing(context, widgetId, !Progress.isEditing(context, widgetId))
+                Widgets.update(context, AppWidgetManager.getInstance(context), widgetId, javaClass, newWordCount(context, widgetId))
             }
-            ACTION_MIDNIGHT, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED -> refreshAll(context)
+            Widgets.ACTION_REMOVE -> {
+                val slot = intent.getIntExtra(Widgets.EXTRA_SLOT, -1)
+                val word = intent.getIntExtra(Widgets.EXTRA_WORD, -1)
+                // Yalnız o satırda hâlâ aynı kelime varsa uygulanır (hızlı/art arda dokunuş koruması).
+                if (slot >= 0 && word >= 0 && Progress.replace(context, slot, word)) Widgets.refreshAll(context)
+            }
+            Widgets.ACTION_MIDNIGHT, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED,
+            Intent.ACTION_MY_PACKAGE_REPLACED -> Widgets.refreshAll(context)
         }
     }
 
@@ -38,96 +57,67 @@ class WordWidget : AppWidgetProvider() {
     }
 
     override fun onDisabled(context: Context) {
-        context.getSystemService(AlarmManager::class.java).cancel(midnightIntent(context))
+        if (Progress.smallIds(context).isEmpty() && Progress.largeIds(context).isEmpty()) Widgets.cancelMidnight(context)
+    }
+}
+
+/** Tüm widget'ları güncelleme ve zamanlama. Sürekli çalışan servis yok: gece için tek bir esnek alarm. */
+object Widgets {
+    const val ACTION_MIDNIGHT = "com.olcay.b2words.MIDNIGHT"
+    const val ACTION_TOGGLE_EDIT = "com.olcay.b2words.TOGGLE_EDIT"
+    const val ACTION_REMOVE = "com.olcay.b2words.REMOVE"
+    const val EXTRA_WIDGET = "widget"
+    const val EXTRA_SLOT = "slot"
+    const val EXTRA_WORD = "word"
+
+    /** Gün kontrolü bir kez yapılır; ardından tüm widget'lar aynı durumu (ortak kelimeler, ortak ilerleme) çizer. */
+    fun refreshAll(context: Context) {
+        val manager = AppWidgetManager.getInstance(context)
+        val snap = Progress.snapshot(context)
+        Progress.smallIds(context).forEach {
+            update(context, manager, it, WordWidget::class.java, Progress.smallCount(context, it), snap)
+        }
+        Progress.largeIds(context).forEach {
+            update(context, manager, it, WordWidgetLarge::class.java, Progress.LARGE_COUNT, snap)
+        }
+        scheduleMidnight(context)
     }
 
-    companion object {
-        const val ACTION_MIDNIGHT = "com.olcay.b2words.MIDNIGHT"
-        const val ACTION_KNOW = "com.olcay.b2words.KNOW"
-        const val EXTRA_WORD = "word"
+    fun update(
+        context: Context, manager: AppWidgetManager, widgetId: Int, providerClass: Class<*>, count: Int,
+        snap: Progress.Snapshot = Progress.snapshot(context),
+    ) {
+        val options = manager.getAppWidgetOptions(widgetId)
+        val views = WidgetRenderer.build(
+            context = context,
+            widgetId = widgetId,
+            providerClass = providerClass,
+            count = count,
+            editing = Progress.isEditing(context, widgetId),
+            snap = snap,
+            heightDp = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0),
+        )
+        manager.updateAppWidget(widgetId, views)
+    }
 
-        private val slotIds = intArrayOf(R.id.slot1, R.id.slot2, R.id.slot3, R.id.slot4, R.id.slot5)
-        private val wordIds = intArrayOf(R.id.word1, R.id.word2, R.id.word3, R.id.word4, R.id.word5)
-        private val posIds = intArrayOf(R.id.pos1, R.id.pos2, R.id.pos3, R.id.pos4, R.id.pos5)
-        private val defIds = intArrayOf(R.id.def1, R.id.def2, R.id.def3, R.id.def4, R.id.def5)
-        private val exIds = intArrayOf(R.id.ex1, R.id.ex2, R.id.ex3, R.id.ex4, R.id.ex5)
-        private val knowIds = intArrayOf(R.id.know1, R.id.know2, R.id.know3, R.id.know4, R.id.know5)
+    private fun midnightIntent(context: Context): PendingIntent =
+        PendingIntent.getBroadcast(
+            context, 1,
+            Intent(context, WordWidget::class.java).setAction(ACTION_MIDNIGHT),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
 
-        fun refreshAll(context: Context) {
-            val manager = AppWidgetManager.getInstance(context)
-            val ids = manager.getAppWidgetIds(ComponentName(context, WordWidget::class.java))
-            ids.forEach { manager.updateAppWidget(it, buildViews(context, it)) }
-            if (ids.isNotEmpty()) scheduleMidnight(context)
-        }
+    /**
+     * Gece yarısından hemen sonra yenileme. Esnek (inexact) alarm: özel izin gerekmez, pil dostu.
+     * Gecikirse sorun olmaz: her çizimde tarih kontrol edilir ve gün değişimi yalnız bir kez yapılır.
+     * Telefon yeniden başlayınca sistem widget'ları günceller (onUpdate) ve alarm yeniden kurulur.
+     */
+    fun scheduleMidnight(context: Context) {
+        val next = LocalDate.now().plusDays(1).atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli() + 60_000L
+        context.getSystemService(AlarmManager::class.java).set(AlarmManager.RTC, next, midnightIntent(context))
+    }
 
-        fun buildViews(context: Context, widgetId: Int): RemoteViews {
-            val count = Progress.countFor(context, widgetId)
-            val words = Words.all(context)
-            val current = Progress.current(context)
-            val review = Progress.inReview(context)
-            val views = RemoteViews(context.packageName, R.layout.widget)
-
-            val today = LocalDate.now().format(DateTimeFormatter.ofPattern("d MMM", Locale("tr")))
-            views.setTextViewText(R.id.date, today)
-            views.setTextViewText(
-                R.id.mode,
-                if (review) "tekrar · ${Progress.learned(context).size}"
-                else "${Progress.learned(context).size} öğrenildi"
-            )
-
-            // 5 kelimede yer daralır: tanım ve örnek tek satıra iner.
-            val lines = if (count >= 5) 1 else 2
-
-            for (i in slotIds.indices) {
-                val index = current.getOrNull(i)
-                val w = index?.let { words.getOrNull(it) }
-                if (i >= count || w == null) {
-                    views.setViewVisibility(slotIds[i], View.GONE)
-                    continue
-                }
-                views.setViewVisibility(slotIds[i], View.VISIBLE)
-                views.setTextViewText(wordIds[i], w.word)
-                views.setTextViewText(posIds[i], if (w.level == "C2") "${w.pos} · C2" else w.pos)
-                views.setTextViewText(defIds[i], w.definition)
-                views.setTextViewText(exIds[i], "“${w.example}”")
-                views.setInt(defIds[i], "setMaxLines", lines)
-                views.setInt(exIds[i], "setMaxLines", lines)
-                views.setTextViewText(knowIds[i], "✓ Biliyorum")
-
-                val know = Intent(context, WordWidget::class.java)
-                    .setAction(ACTION_KNOW)
-                    .putExtra(EXTRA_WORD, index)
-                views.setOnClickPendingIntent(
-                    knowIds[i],
-                    PendingIntent.getBroadcast(
-                        context, 1000 + widgetId * 10 + i, know,
-                        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-                    )
-                )
-            }
-
-            val open = PendingIntent.getActivity(
-                context, widgetId,
-                Intent(context, MainActivity::class.java),
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-            )
-            views.setOnClickPendingIntent(R.id.root, open)
-            return views
-        }
-
-        private fun midnightIntent(context: Context): PendingIntent =
-            PendingIntent.getBroadcast(
-                context, 1,
-                Intent(context, WordWidget::class.java).setAction(ACTION_MIDNIGHT),
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-            )
-
-        /** Gece yarısından hemen sonra widget'ı yeniler. Özel izin gerektirmeyen esnek alarm. */
-        fun scheduleMidnight(context: Context) {
-            val next = LocalDate.now().plusDays(1).atStartOfDay(ZoneId.systemDefault())
-                .toInstant().toEpochMilli() + 60_000L
-            context.getSystemService(AlarmManager::class.java)
-                .set(AlarmManager.RTC, next, midnightIntent(context))
-        }
+    fun cancelMidnight(context: Context) {
+        context.getSystemService(AlarmManager::class.java).cancel(midnightIntent(context))
     }
 }

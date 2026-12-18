@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Large: 5 yeni + 1 tekrar. Varsayılan olarak daha yüksek; 4x4–4x5 hücre hedeflenir. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="330dp"
+    android:minResizeWidth="220dp"
+    android:minResizeHeight="260dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="4"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="3600000"
+    android:initialLayout="@layout/widget"
+    android:previewLayout="@layout/widget_preview_large"
+    android:description="@string/widget_large_description"
+    android:widgetCategory="home_screen" />

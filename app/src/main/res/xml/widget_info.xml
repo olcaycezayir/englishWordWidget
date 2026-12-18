@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Small: 3 yeni + 1 tekrar. Yükseklik değiştikçe yerleşim WidgetRenderer'da yoğunlaştırılır. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     android:minWidth="250dp"
     android:minHeight="250dp"
-    android:minResizeWidth="180dp"
-    android:minResizeHeight="110dp"
+    android:minResizeWidth="220dp"
+    android:minResizeHeight="200dp"
     android:targetCellWidth="4"
     android:targetCellHeight="3"
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="3600000"
     android:initialLayout="@layout/widget"
-    android:previewLayout="@layout/widget"
+    android:previewLayout="@layout/widget_preview_small"
     android:configure="com.olcay.b2words.ConfigActivity"
-    android:widgetFeatures="reconfigurable"
-    android:description="@string/widget_description"
+    android:widgetFeatures="reconfigurable|configuration_optional"
+    android:description="@string/widget_small_description"
     android:widgetCategory="home_screen" />

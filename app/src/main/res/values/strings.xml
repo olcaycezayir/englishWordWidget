@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">B2 Words</string>
-    <string name="widget_description">Her gün 3 yeni B2 İngilizce kelime</string>
+    <string name="widget_small_label">Today\'s words · 3+1</string>
+    <string name="widget_large_label">Today\'s words · 5+1</string>
+    <string name="widget_small_description">3 new words + 1 review every day</string>
+    <string name="widget_large_description">5 new words + 1 review every day</string>
+    <string name="widget_description">3 new words + 1 review every day</string>
+    <string name="cd_edit">Edit words</string>
+    <string name="cd_done">Done</string>
+    <string name="cd_remove">I already know this word</string>
 </resources>

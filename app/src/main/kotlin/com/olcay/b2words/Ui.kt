@@ -12,13 +12,15 @@ import android.widget.TextView
 class Ui(private val a: Activity) {
     private val night = (a.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
         Configuration.UI_MODE_NIGHT_YES
-    val bg = c(if (night) "#15203A" else "#F4F7FF")
-    val card = c(if (night) "#1C2948" else "#FFFFFF")
-    val ink = c(if (night) "#E6EAF2" else "#12324F")
-    val accent = c(if (night) "#8FB3FF" else "#2F5BD3")
-    val muted = c(if (night) "#9AA4B8" else "#5B6475")
-    val knowBg = c(if (night) "#1F3B33" else "#DDF3E4")
-    val knowText = c(if (night) "#8EE0AE" else "#1E7A44")
+    // Widget ile aynı palet
+    val bg = c(if (night) "#1A1C23" else "#FAFAFC")
+    val card = c(if (night) "#242733" else "#FFFFFF")
+    val ink = c(if (night) "#ECEEF6" else "#13162B")
+    val accent = c(if (night) "#8DAAFF" else "#2855DC")
+    val onAccent = c(if (night) "#13162B" else "#FFFFFF")
+    val muted = c(if (night) "#9CA3AF" else "#6B7280")
+    val knowBg = c(if (night) "#163A33" else "#DDF7EF")
+    val knowText = c(if (night) "#6EDDC6" else "#007D6B")
 
     private fun c(hex: String) = Color.parseColor(hex)
 
