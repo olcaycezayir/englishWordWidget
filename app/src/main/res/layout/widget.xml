@@ -205,7 +205,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View android:id="@+id/divider2"
+            <FrameLayout android:id="@+id/divider2"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -283,7 +283,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View android:id="@+id/divider3"
+            <FrameLayout android:id="@+id/divider3"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -361,7 +361,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View android:id="@+id/divider4"
+            <FrameLayout android:id="@+id/divider4"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -439,7 +439,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View android:id="@+id/divider5"
+            <FrameLayout android:id="@+id/divider5"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />

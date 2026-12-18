@@ -191,7 +191,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -255,7 +255,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -319,7 +319,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
@@ -383,7 +383,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <View
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/w_divider" />
